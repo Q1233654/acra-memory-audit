@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this artifact, please cite it as a technical report."
 title: "ACRA: Source Labels Are Environmental Priors, Not Reliability"
+type: report
 abstract: "A pre-registered measurement study of source-label priors in LLM memory, with natural conflicts, a fixed-foil threshold, a 7B scale check, and a no-label content-selection control. This is a technical report, not a peer-reviewed paper."
 authors:
   - name: "ACRA Project"
