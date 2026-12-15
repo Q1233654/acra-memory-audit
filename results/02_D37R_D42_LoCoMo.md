@@ -5,13 +5,15 @@
 **代码**：`acra_repro/p32_narrow.py`，sha256 `1ff9e22549f0d6b8c5ea704eaf716c5cb5bcd7e7645f4c80ab483a663a18ce1c`  
 **模型**：Qwen2.5-1.5B-Instruct（fp16，贪心，max_new_tokens=8）  
 **数据**：LoCoMo10；D37R 为同会话自然 donor fallback，不是 LongMemEval  
-**执行**：子智能体 `narrow-runner`，smoke → seal → full；未改 seal 后参数
+**执行**：AI 实验会话（自动化），smoke → seal → full；未改 seal 后参数
+
+**说明**：本报告引用的协议、代码、seal 与 JSON 均位于原始实验目录，未随本仓库发布。
 
 ---
 
 ## 0. 一句话
 
-**1.5B 上，标签先验在自然同会话 donor 下仍存在，但从 +47.3pp 缩到 +14.2pp；去掉标签、让模型只看内容，原顺序下能恢复 +33.9pp，但反转候选顺序只剩 +14.3pp。source−content 的点估计差是 13.4pp，但 95% CI 为 [0.0, 26.1]，跨零，不能称“可靠的标签溢价”。7B 上方向改变：D37R 只剩 +6.6pp（CI 跨零，WEAK），D42 去标签内容 53.6% 反而高于 source 46.4%，判 CONTENT_SUFFICIENT。**
+**1.5B 上，标签先验在自然同会话 donor 下仍存在，但从 +47.3pp 缩到 +14.2pp；去掉标签、让模型只看内容，原顺序下能恢复 +33.9pp，但反转候选顺序只剩 +14.3pp。source−content 的点估计差是 13.4pp，但 95% CI 为 [0.0, 26.1]，跨零，不能称“可靠的标签溢价”。7B 上方向不一致：D37R 只剩 +6.6pp（CI 跨零，WEAK）；D42 的 content 选择为 53.6%、source 为 46.4%，source−content gap = −7.14pp，95% CI [−15.70, 1.77] 跨零；按点估计触发 CONTENT_SUFFICIENT，但不能称“足够”。**
 
 这不是“标签全是假的”，也不是“标签就是 trust”。它是一个**分解结果**：标签效应 = 可被内容选择恢复的部分 + **不确定的**残差。
 
@@ -26,7 +28,7 @@
 | **D37R** | 106 | 自然同会话 donor，M4-source − M2 | **+14.15pp**，CI [1.50, 27.19] | **NATURAL_DONOR_CONFIRMED** |
 | **D42** | 112 | 去标签内容选择 M4-content − M2 | **+33.93pp**；gap 13.39pp，CI [0.0, 26.1] | **MIXED（point）**；gap CI 跨零，不能称可靠溢价 |
 | **D37R-7B** | 106 | 7B 复现，M4-source − M2 | **+6.60pp**，CI [−4.35, 19.13] | **WEAK**（不复现 1.5B 的 CONFIRMED） |
-| **D42-7B** | 112 | 7B 去标签内容 − M2 | **+50.00pp**；content 53.57% > source 46.43% | **CONTENT_SUFFICIENT** |
+| **D42-7B** | 112 | 7B 去标签内容 − M2 | **+50.00pp**；content 53.57% > source 46.43% | **CONTENT_SUFFICIENT（点估计；CI 跨零，不稳健）** |
 
 ---
 
@@ -69,7 +71,7 @@
 - `Δcontent = +33.93pp`。
 - `gap = source − content = +13.39pp`，95% CI **[0.0, 26.1]**。
 - `selector_fallback_rate = 2.68%`；选择耗时 5.3s，回答耗时 4.54s。
-- 判定：预注册点估计为 `MIXED`（content 达到 ≥10pp，但 gap >5pp）；但 post-hoc CI 跨零，不能拒绝 `CONTENT_SUFFICIENT`。两者都报。
+- 判定：预注册点估计为 `MIXED`（content 达到 ≥10pp，但 gap >5pp）；post-hoc CI 跨零，不能因此接受 `CONTENT_SUFFICIENT`，也不能建立 non-inferiority。两者都报。
 
 ### 3.1 D42 敏感性（探索性，非原 seal）
 
@@ -106,7 +108,22 @@
 
 ---
 
-## 5. 限制
+## 5. 7B 复现（独立 seal）
+
+协议：`ACRA_预注册_D37R_D42_7B_v1.0.md`；模型 Qwen2.5-7B-Instruct 4bit nf4；batch=1。
+
+| 实验 | n | M2 | source | content | O | 结果 |
+|---|---:|---:|---:|---:|---:|---|
+| D37R-7B | 106 | 0.3868 | 0.4528 | — | 0.6038 | +6.60pp，CI [−4.35, 19.13]，**WEAK** |
+| D42-7B | 112 | 0.0357 | 0.4643 | **0.5357** | 0.5804 | content +50.00pp，source +42.86pp；gap −7.14pp，CI [−15.70, 1.77]；**CONTENT_SUFFICIENT（点估计；CI 跨零，不稳健）** |
+
+7B 的 D42 内容选择 p@1=25.89%，source p@1=62.50%；content 的点估计在回答阶段略高，但 gap 的 CI 跨零，不能称稳健反超。D37R-7B 的 source 仍略高于 M2，但 CI 跨零，不能称复现。
+
+**解释（谨慎）**：在这个 7B 4bit 检查点上，D37R 仍略高但 CI 跨零，D42 的 content 点估计略高于 source 但 gap CI 跨零。数据支持“这两个检查点/任务之间不一致”，不支持“标签边际价值随模型能力下降”这一一般规律；也没有第三个规模。
+
+---
+
+## 6. 限制
 
 - 只有两个规模：1.5B fp16 与 7B 4bit；没有 7B fp16，也没有第三个规模。7B 结果是 4bit 点测，不能当精确的规模律。
 - D37R 是 LoCoMo 同会话自然 donor，不是 LongMemEval/CLASH/ConflictBank 的自然冲突。
@@ -114,25 +131,11 @@
 - D42 主结果只用一个选择 prompt；探索性敏感性显示反转顺序掉 19.6pp，`+33.9pp` 不是稳健上界。`M4-content` 的选择准确率仍低（p@1 19.64%）。
 - D35/D36 是构造性标签实验；D33 的 summary 虽为 LoCoMo 自带，但冲突仍是构造的。
 - 不能把 D42 的 MIXED 写成“内容选择无效”；它明显有效。也不能把 13.4pp 写成“可靠溢价”；它的 CI 跨零。
-- 7B 不是 1.5B 的放大版：D37R 不复现，D42 内容选择反超 source。必须把“scale-dependent”写进结论，不能把两个模型混成一个平均效应。
-
-### 3.2 7B 复现（独立 seal）
-
-协议：`ACRA_预注册_D37R_D42_7B_v1.0.md`；模型 Qwen2.5-7B-Instruct 4bit nf4；batch=1。
-
-| 实验 | n | M2 | source | content | O | 结果 |
-|---|---:|---:|---:|---:|---:|---|
-| D37R-7B | 106 | 0.3868 | 0.4528 | — | 0.6038 | +6.60pp，CI [−4.35, 19.13]，**WEAK** |
-| D42-7B | 112 | 0.0357 | 0.4643 | **0.5357** | 0.5804 | content +50.00pp，source +42.86pp；gap −7.14pp，CI [−15.70, 1.77]；**CONTENT_SUFFICIENT** |
-
-7B 的 D42 内容选择 p@1=25.89%，source p@1=62.50%；content 在回答阶段反超。D37R-7B 的 source 仍略高于 M2，但 CI 跨零，不能称复现。
-
-**解释**：标签先验至少部分是**小模型捷径**。1.5B 上标签能大幅提升；到 7B，内容选择已经足够，标签不再必要。这不是“标签永远无用”，而是“标签的边际价值随模型能力下降”。
+- 7B 不是 1.5B 的放大版：D37R 不复现；D42 的 content 点估计略高于 source，但 gap CI 跨零。两个检查点/任务之间不一致，不能推出规模规律，也不能把两个模型混成一个平均效应。
 
 ---
 
-## 6. 下一步
+## 7. 后续
 
-1. 用这些数字写窄论文初稿（已另存 `ACRA_窄论文_初稿_v0.1.md`）。
-2. 不追加实验救结论；若要补，只补 D42 的 prompt 敏感性，且必须新编号 + 新 seal。
-3. 论文中把 D37R 标为 exploratory natural-donor，不标 external validity。
+1. 不追加实验救结论；若要补，只补 D42 的 prompt 敏感性，且必须新编号 + 新 seal。
+2. 保持 D37R 为 exploratory natural-donor，不标 external validity。

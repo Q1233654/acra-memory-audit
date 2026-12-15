@@ -6,7 +6,6 @@ authors:
   - name: "ACRA Project"
 version: "0.4.0"
 date-released: "2026-12-14"
-repository-code: "https://github.com/Q1233654/acra-memory-audit"
 url: "https://github.com/Q1233654/acra-memory-audit"
 license: "CC-BY-4.0"
 keywords:

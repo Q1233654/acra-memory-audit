@@ -1,12 +1,14 @@
 # ACRA D45 no-label 内容选择 —— 结果报告 v0.1
 
 **日期**：2026-12-14
-**执行者**：独立实验执行 Agent（未参与协议与代码编写）
+**执行**：另一个 AI 执行会话（未参与协议/代码编写）；不是独立人工复核
 **协议**：`ACRA_预注册_D45_no_label_v1.0.md`（sealed，未改动）
 **代码**：`acra_repro/p45_nolabel.py`（未改动）
 **结果 JSON**：`acra_repro/out/e45_nolabel.json`
 **控制台日志**：`acra_repro/out/e45_console.log`
 **对照来源**：`acra_repro/out/e38_d37n_v11_1.5b.json`（只读，未重跑）
+
+**说明**：本报告引用的协议、代码、JSON 和日志均位于原始实验目录，未随本仓库发布。
 
 ---
 
@@ -25,7 +27,7 @@
 | full 耗时 | 22.3 s |
 | full 执行的训练/推理配置 | Qwen2.5-1.5B-Instruct，fp16，bs=8，贪心解码；选择 `max_new_tokens=8`，回答 `max_new_tokens=32` |
 | n | 56 items / 112 rows（两顺序各 56） |
-| 运行环境 | Windows 本机，Python 3.12.10，torch 2.6.0+cu124，RTX 4060 Laptop 8GB |
+| 运行环境 | 单卡 8GB（RTX 4060 Laptop），Windows，Python 3.12.10，torch 2.6.0+cu124 |
 
 分段耗时（stdout）：select gold-first 2.2 s，answer gold-first 3.5 s，select foil-first 1.8 s，answer foil-first 3.4 s；其余为模型加载（约 10 s）。
 
@@ -103,7 +105,7 @@ full 只运行一次，未因任何结果重跑。
 
 两条充分条件同时满足，且不满足 `CONTENT_SUFFICIENT`（要求 ans_acc ≥ 0.80 且 sel_acc ≥ 0.80）。
 
-**按协议解释**：内容选择失败。没有 `document` 标签时，1.5B 模型无法稳定靠内容本身在两段 turn 中挑出 gold；标签确实在替模型做排他性选择。按协议 §0 的措辞，这一臂支持"M4 闭合"（标签 = 排他性指针），而不是"标签只是内容可靠性先验"。
+**按协议解释**：内容选择失败。没有 `document` 标签时，1.5B 模型无法稳定靠内容本身在两段 turn 中挑出 gold；标签确实在替模型做排他性选择。按协议 §0 的措辞，这一臂与“标签在承担排他性选择”一致；但这是行为层面的解释，不等于证明“标签 = 排他性指针”，也不等于“标签只是内容可靠性先验”。
 
 **位置偏差**：`position_bias = 0.1786`（gold-first 0.6607 − foil-first 0.4821），`position_bias_flag = True`（|差| > 0.15）。按协议 §5，只报 `POSITION_BIAS`，**不改主判定**。注意该偏差方向本身与"内容判断"不一致：同一对 turn 仅交换顺序，选中 gold 的比例就掉 17.9pp。
 
