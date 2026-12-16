@@ -5,8 +5,8 @@ type: report
 abstract: "A pre-registered measurement study of source-label priors in LLM memory, with natural conflicts, a fixed-foil threshold, a 7B scale check, and a no-label content-selection control. This is a technical report, not a peer-reviewed paper."
 authors:
   - name: "ACRA Project"
-version: "0.4.0"
-date-released: "2026-12-14"
+version: "0.4.1"
+date-released: "2026-12-16"
 url: "https://github.com/Q1233654/acra-memory-audit"
 license: "CC-BY-4.0"
 keywords:
