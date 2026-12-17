@@ -44,7 +44,7 @@
 | M4-speaker | 0.3396 | 0.0000 |
 | O | 0.6981 | 1.0000 |
 
-- `Δsource = +14.15pp`，95% CI **[+1.96, +27.38]**。
+- `Δsource = +14.15pp`，95% CI **[+1.96, +27.38]**（cluster bootstrap，5000 次，seed 17；聚类单位为 conversation，共 10 个）。
 - `donor_same_speaker_rate = 45.28%`；`donor_bm25_mean = 7.74`。
 - 判定：`NATURAL_DONOR_CONFIRMED`（n≥30、O≥0.50、M2 p@1≤0.50、Δ≥10pp、CI 下界>0）。
 
