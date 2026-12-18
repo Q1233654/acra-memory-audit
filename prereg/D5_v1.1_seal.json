@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D5_v1.1_Amendment1.md",
+  "version": "D5_v1.1",
+  "sha256_prereg": "d933c31e465f253ea6f2b13dd4d5628f997ce34acb61b2120782ef846fe2e078",
+  "sha256_code": "340f3526ae0ae67a305e4ad5c8d0ae215795c363c99780d631a93ee308bf16da",
+  "sealed_at": "2026-12-13T02:50:04Z",
+  "note": "Amendment 独立链；v1.0 seal 继续有效"
+}

@@ -1,0 +1,10 @@
+{
+  "protocol_id": "D43_pi_sweep_v1.0",
+  "sealed_at_utc": "2026-12-14T13:06:58.657351+00:00",
+  "protocol_path": "prereg/protocols/ACRA_预注册_D43_pi_sweep_v1.0.md",
+  "protocol_sha256": "a9f6bbd7871c77cdfb2bc06f6e36addcfd3c734e8a9ce0b558b7c7894dce3e19",
+  "code_path": "code/p38_d37n_v11.py",
+  "code_sha256": "8b01c59515b6bd991f09a6dad5b955b74615b1c685980e50908065b5cac80d44",
+  "data": "LongMemEval oracle knowledge-update; D37N v1.1 gold-turn set",
+  "model": "Qwen2.5-1.5B"
+}

@@ -1,0 +1,1 @@
+{"event": "seal", "protocol": "ACRA_预注册_D13_v1.0.md", "version": "D13_v1.0", "sha256_prereg": "8ecf4c35718d8215693f014be31969a06ba1821b84ea169a4e0ca8bdb376cf98", "sha256_code": "88aa0691938936f2339eeccad876a705dbc57389f95fef8aed183267a6fd875b", "sealed_at": "2026-12-13T04:22:28Z", "note": "E18b：无泄漏改写（原/1.5B/规则/7B）；含泄漏率检查"}

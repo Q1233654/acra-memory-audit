@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D15_v1.0.md",
+  "version": "D15_v1.0",
+  "sha256_prereg": "e06201c1a05020a51fa0a0a0d9ba265c67e79110f25e084bab20de7547f8e8d3",
+  "sha256_code": "c1d422f464a13daa0c271fcaadf886da5168441248812c614794275882629bfb",
+  "sealed_at": "2026-12-13T04:35:53Z",
+  "note": "自然检索 2x2：M4 锚定重排 × M5 规则改写；含交互项"
+}

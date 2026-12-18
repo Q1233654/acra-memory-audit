@@ -1,0 +1,10 @@
+{
+  "protocol": "ACRA_预注册_D31_D34_v1.0.md",
+  "amendment": "ACRA_预注册_D31_D34_v1.2_Amendment2.md",
+  "version": "D31_D34_v1.2_Amendment2",
+  "sha256_prereg": "cc7af2b41ee21ec35320b124f2c0fb3ebd252fab64342189002804bced9663b1",
+  "sha256_amendment": "daec26832b063fe6025bde3d6ae1d8c99159f2929fb6b61bdbd944bd999341da",
+  "sha256_code": "d89f62f5836d0066732bf71aa25b301a7370ddbc3a3c5d932f9ff4b6ca0e4d6f",
+  "sealed_at": "2026-12-14T05:51:23Z",
+  "note": "只缓存 D34 donor 列表；D31-D33 归 v1.0。"
+}

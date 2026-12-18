@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D12_v1.0.md",
+  "version": "D12_v1.0",
+  "sha256_prereg": "f881ef482a8a5234b7253b365135865fc2526446496973063ac4e5e3fa2a152a",
+  "sha256_code": "a7ba9e68081627e9a64bb94743d1bff8c571ab9c568b8ff03898c11a64f8364a",
+  "sealed_at": "2026-12-13T04:16:32Z",
+  "note": "E18 单独执行：原问题 / 模型改写 / oracle 改写 p@k"
+}

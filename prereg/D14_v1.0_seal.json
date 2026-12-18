@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D14_v1.0.md",
+  "version": "D14_v1.0",
+  "sha256_prereg": "da324adda5644bf541911a1f3f28d5cf2772fa9d73c74beb16724747101f12a6",
+  "sha256_code": "fac88492a686d029281f20a6753a75fde4d03e51a5c5b7448d0dd0fb6f582b8c",
+  "sealed_at": "2026-12-13T04:31:46Z",
+  "note": "M4 新话题门控：q_overlap>=1 才启用；排序层"
+}

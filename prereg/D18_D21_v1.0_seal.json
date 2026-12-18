@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D18_D21_v1.0.md",
+  "version": "D18_D21_v1.0",
+  "sha256_prereg": "12402d22d59c4a99d9f158865b98bbb791d4df970da999cff84d15520ba0ecbc",
+  "sha256_code": "47a5aa96f612171931b23234fdf52be2efe08f5b349a0f6831ab7e85c56ec7d2",
+  "sealed_at": "2026-12-14T03:19:04Z",
+  "note": "D18 干扰 3/5/10；D19 top-k 1/2/3；D20 BM25/hybrid；D21 四变体；1.5B 全跑、7B 确认点"
+}

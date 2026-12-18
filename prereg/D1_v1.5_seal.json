@@ -1,0 +1,23 @@
+{
+  "protocol": "ACRA_预注册_D1_v1.5_Amendment2.md",
+  "protocol_sha256": "35d266a17f56535f835a19bba1913de26aeb83a75068da6e739b5083cea4a3a9",
+  "code_sha256": {
+    "llm_task_v15.py": "493c10327c2f76f5d090365cd80fa6bc7f07962fc24c105a5dd2d048e37a432b"
+  },
+  "sealed_at_utc": "2026-12-12T05:49:33Z",
+  "prior_data_seen": "D1 确认性（n=200）、E1/E2/E3、P0 反排、MC-10 配对、P1 分解计数、H9 pilot（种子 0–19）全部已知；本版为记账，不含未见数据的预测。",
+  "alpha": 0.05,
+  "delta": 0.05,
+  "n_boot": 10000,
+  "metric_version": "acc-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "top_k": 2,
+  "supersedes": "none（增量修订，不覆盖 v1.2 / v1.3 / v1.4）",
+  "new_hypotheses": [],
+  "withdrawn": [
+    "D1-L4-H9"
+  ],
+  "verdicts": {
+    "D1-L4-H7": "INADMISSIBLE"
+  }
+}

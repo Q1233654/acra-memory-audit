@@ -1,0 +1,10 @@
+{
+  "protocol": "ACRA_预注册_D35_D41_v1.0.md",
+  "amendment": "ACRA_预注册_D35_D41_v1.1_Amendment1.md",
+  "version": "D35_D41_v1.1_Amendment1",
+  "sha256_prereg": "6640ebb8cf269944d1fa2d954f36b89ea7d693b90fb57ee71cb2b3c6ee612ab2",
+  "sha256_amendment": "c45577584398ca7b836447dbc9f9c5e887f03bee7db85733da1400ac153a82b9",
+  "sha256_code": "640febabd28f3da9846fa22d65ea6d75007fd1ac178a8c1d180df423aa70774f",
+  "sealed_at": "2026-12-14T07:53:05Z",
+  "note": "只修 M4-source 臂名；D35/D36 首次结果作废并重跑。"
+}

@@ -1,0 +1,11 @@
+{
+  "protocol_id": "D37R_D42_v1.0",
+  "sealed_at_utc": "2026-12-14T10:53:31.071486+00:00",
+  "protocol_path": "prereg/protocols/ACRA_预注册_D37R_D42_v1.0.md",
+  "protocol_sha256": "72038bcd7f232b8bb0bc7e1c1b7a05a5f23267dc2b5d98e8ab64b5e6b47e73a4",
+  "code_path": "code/p32_narrow.py",
+  "code_sha256": "1ff9e22549f0d6b8c5ea704eaf716c5cb5bcd7e7645f4c80ab483a663a18ce1c",
+  "model": "Qwen2.5-1.5B",
+  "scope": "narrow-paper track; independent of D35-D41 seal",
+  "note": "D35/D36 gate was STOP_LABEL_PRIOR; D37-D41 were never run. D37R is a LoCoMo natural-donor fallback, not LongMemEval."
+}

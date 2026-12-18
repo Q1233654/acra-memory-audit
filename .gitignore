@@ -1,6 +1,6 @@
 models/
-data/
-out/
+data/*
+!data/README.md
 __pycache__/
 *.pyc
 .DS_Store

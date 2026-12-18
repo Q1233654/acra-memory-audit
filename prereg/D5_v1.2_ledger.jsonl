@@ -1,0 +1,1 @@
+{"event": "seal", "protocol": "ACRA_预注册_D5_v1.2_Amendment2.md", "version": "D5_v1.2", "sha256_prereg": "561974f783b3c160afb313077364e4c67e28a776c119ffd46f5755093802f7c4", "sha256_code": "20e5fd7e225a5fae79020777a2b338d3a45454e32512896e58cbd0010f8f71cd", "sealed_at": "2026-12-13T02:58:24Z", "note": "use_kernels=False 环境修复；判定规则沿用 v1.1"}

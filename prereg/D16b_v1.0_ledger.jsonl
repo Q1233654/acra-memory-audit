@@ -1,0 +1,1 @@
+{"event": "seal", "protocol": "ACRA_预注册_D16b_v1.0.md", "version": "D16b_v1.0", "sha256_prereg": "d70625843031b74fd86044d98f36f6ec0f51d84c8bc8527577cf4a58fc1ed64f", "sha256_code": "d2995b4b71b06a09dbdb6dd4954b9428503dce906ecd14d0d86d394fbb737d99", "sealed_at": "2026-12-14T02:04:32Z", "note": "7B 4bit，同一 D16 test split，oracle c_max；bs=1"}

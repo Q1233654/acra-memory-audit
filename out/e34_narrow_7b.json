@@ -1,0 +1,6631 @@
+{
+  "protocol": "D37R_D42_7B_v1.0",
+  "model": "Qwen2.5-7B-Instruct",
+  "quant": "nf4-4bit",
+  "smoke": false,
+  "n_requested": 150,
+  "bs": 1,
+  "D37R": {
+    "n": 106,
+    "arms": {
+      "M2": {
+        "acc": 0.3868,
+        "p1": 0.2547,
+        "empty": 0.0,
+        "n": 106
+      },
+      "M4-source-type": {
+        "acc": 0.4528,
+        "p1": 0.566,
+        "empty": 0.0,
+        "n": 106
+      },
+      "M4-speaker": {
+        "acc": 0.3585,
+        "p1": 0.0,
+        "empty": 0.0,
+        "n": 106
+      },
+      "O": {
+        "acc": 0.6038,
+        "p1": 1.0,
+        "empty": 0.0,
+        "n": 106
+      }
+    },
+    "delta_source": 0.066,
+    "ci": [
+      -0.0467,
+      0.1899
+    ],
+    "donor_same_speaker_rate": 0.4528,
+    "donor_bm25_mean": 7.7388,
+    "verdict": "WEAK",
+    "rows": [
+      {
+        "sample": 9,
+        "q": "What was the artists Calvin used to listen to when he was a kid?",
+        "gold": "Tupac and Dr. Dre",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory store does not contain information about",
+          "M4-source-type": "Tupac and Dr. Dre.",
+          "M4-speaker": "The information provided does not include any details",
+          "O": "Tupac and Dr. Dre."
+        },
+        "idx": {
+          "M2": 486,
+          "M4-source-type": 568,
+          "M4-speaker": 405,
+          "O": 568
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What kind of programs are John's siblings making?",
+        "gold": "basic games and stories",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory does not specify what kind of",
+          "M4-source-type": "Basic games and stories.",
+          "M4-speaker": "The question provided does not match the information",
+          "O": "Basic games and stories."
+        },
+        "idx": {
+          "M2": 489,
+          "M4-source-type": 689,
+          "M4-speaker": 573,
+          "O": 689
+        }
+      },
+      {
+        "sample": 5,
+        "q": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+        "gold": "Go hiking",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "They planned to exchange updates on the search",
+          "M4-source-type": "They planned to exchange updates on the search",
+          "M4-speaker": "The memory does not provide enough information to",
+          "O": "Go hiking with their furry friends."
+        },
+        "idx": {
+          "M2": 687,
+          "M4-source-type": 687,
+          "M4-speaker": 615,
+          "O": 675
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which movie's theme is Tim's favorite to play on the piano?",
+        "gold": "\"Harry Potter and the Philosopher's Stone\"",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Harry Potter and the Philosopher's Stone",
+          "M4-source-type": "Harry Potter and the Philosopher's Stone",
+          "M4-speaker": "Not specified in the memory.",
+          "O": "Harry Potter and the Philosopher's Stone"
+        },
+        "idx": {
+          "M2": 680,
+          "M4-source-type": 680,
+          "M4-speaker": 161,
+          "O": 680
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What instrument did James used to play when he was younger?",
+        "gold": "guitar",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Guitar",
+          "M4-source-type": "Guitar",
+          "M4-speaker": "Guitar",
+          "O": "Guitar"
+        },
+        "idx": {
+          "M2": 532,
+          "M4-source-type": 691,
+          "M4-speaker": 532,
+          "O": 691
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What is Nate's favorite movie trilogy?",
+        "gold": "Lord of the Rings",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The information provided does not specify Nate's",
+          "M4-speaker": "The given memory does not provide information about",
+          "O": "The information provided does not specify Nate's"
+        },
+        "idx": {
+          "M2": 456,
+          "M4-source-type": 629,
+          "M4-speaker": 12,
+          "O": 629
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What event did John participate in to show support for veterans' rights?",
+        "gold": "marching event",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "John participated in a marching event for veterans",
+          "M4-source-type": "John participated in a marching event for veterans",
+          "M4-speaker": "A marching event.",
+          "O": "John participated in a marching event for veterans"
+        },
+        "idx": {
+          "M2": 663,
+          "M4-source-type": 663,
+          "M4-speaker": 450,
+          "O": 663
+        }
+      },
+      {
+        "sample": 5,
+        "q": "Did Andrew have a pet dog during March 2023?",
+        "gold": "No",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Not mentioned in the given memory.",
+          "M4-source-type": "There is no information in the provided memory",
+          "M4-speaker": "Not mentioned in the memory.",
+          "O": "There is no information in the provided memory"
+        },
+        "idx": {
+          "M2": 420,
+          "M4-source-type": 677,
+          "M4-speaker": 643,
+          "O": 677
+        }
+      },
+      {
+        "sample": 3,
+        "q": "Where did Joanna travel to in July 2022?",
+        "gold": "Woodhaven",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not specify the location",
+          "M4-source-type": "The information provided does not include details about",
+          "M4-speaker": "The information provided does not contain any details",
+          "O": "Woodhaven"
+        },
+        "idx": {
+          "M2": 322,
+          "M4-source-type": 641,
+          "M4-speaker": 77,
+          "O": 631
+        }
+      },
+      {
+        "sample": 0,
+        "q": "Where did Caroline move from 4 years ago?",
+        "gold": "Sweden",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The information about where Caroline moved from",
+          "M4-speaker": "Caroline's home country.",
+          "O": "The information about where Caroline moved from"
+        },
+        "idx": {
+          "M2": 292,
+          "M4-source-type": 419,
+          "M4-speaker": 47,
+          "O": 419
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What outdoor activity did Jolene suggest doing together with Deborah?",
+        "gold": "Surfing",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not include Jol",
+          "M4-source-type": "There is no information about any outdoor activity",
+          "M4-speaker": "The memory provided does not contain information about",
+          "O": "The memory does not mention Jolene"
+        },
+        "idx": {
+          "M2": 414,
+          "M4-source-type": 699,
+          "M4-speaker": 318,
+          "O": 681
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What type of show did Nate host where he taught vegan ice cream recipes?",
+        "gold": "a cooking show",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Cooking show",
+          "M4-source-type": "Cooking show",
+          "M4-speaker": "Cooking show",
+          "O": "Cooking show"
+        },
+        "idx": {
+          "M2": 633,
+          "M4-source-type": 633,
+          "M4-speaker": 401,
+          "O": 633
+        }
+      },
+      {
+        "sample": 5,
+        "q": "What did Audrey organize with the neighbors' dogs?",
+        "gold": "a doggy playdate",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Audrey organized a doggy playdate",
+          "M4-source-type": "Audrey organized a doggy playdate",
+          "M4-speaker": "The memory provided does not contain any information",
+          "O": "Audrey organized a doggy playdate"
+        },
+        "idx": {
+          "M2": 679,
+          "M4-source-type": 679,
+          "M4-speaker": 65,
+          "O": 679
+        }
+      },
+      {
+        "sample": 4,
+        "q": "How long does John usually hold the yoga pose he shared with Tim?",
+        "gold": "30-60 seconds",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The question cannot be answered with the given",
+          "M4-source-type": "The memory provided does not include any information",
+          "M4-speaker": "30-60 seconds",
+          "O": "30-60 seconds"
+        },
+        "idx": {
+          "M2": 441,
+          "M4-source-type": 692,
+          "M4-speaker": 442,
+          "O": 682
+        }
+      },
+      {
+        "sample": 6,
+        "q": "How many pets does James have?",
+        "gold": "Three dogs.",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not mention how many",
+          "M4-source-type": "Three dogs.",
+          "M4-speaker": "The information provided does not mention how many",
+          "O": "Three dogs."
+        },
+        "idx": {
+          "M2": 384,
+          "M4-source-type": 693,
+          "M4-speaker": 144,
+          "O": 693
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What does Nate feel he could do when out in cool places like Whispering Falls?",
+        "gold": "write a whole movie",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Write a whole movie.",
+          "M4-source-type": "The question seems to be based on a",
+          "M4-speaker": "The memory provided does not include information about",
+          "O": "The question seems to be based on a"
+        },
+        "idx": {
+          "M2": 210,
+          "M4-source-type": 635,
+          "M4-speaker": 383,
+          "O": 635
+        }
+      },
+      {
+        "sample": 8,
+        "q": "What did Evan mention he had been searching for fruitlessly for half an hour?",
+        "gold": "his keys",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Evan mentioned he had been searching for",
+          "M4-source-type": "Apology",
+          "M4-speaker": "Evan mentioned he had been searching for",
+          "O": "Evan's keys."
+        },
+        "idx": {
+          "M2": 114,
+          "M4-source-type": 519,
+          "M4-speaker": 114,
+          "O": 509
+        }
+      },
+      {
+        "sample": 8,
+        "q": "Which country was Evan visiting in May 2023?",
+        "gold": "Canada",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include the location",
+          "M4-source-type": "The information provided does not include the location",
+          "M4-speaker": "The information provided does not include the location",
+          "O": "Canada"
+        },
+        "idx": {
+          "M2": 519,
+          "M4-source-type": 519,
+          "M4-speaker": 394,
+          "O": 511
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What substitution does Nate suggest for butter in dairy-free baking?",
+        "gold": "dairy-free margarine or coconut oil",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Memory does not provide specific substitution details.",
+          "M4-source-type": "Nate suggests dairy-free margarine or",
+          "M4-speaker": "dairy-free margarine or coconut oil",
+          "O": "Nate suggests dairy-free margarine or"
+        },
+        "idx": {
+          "M2": 392,
+          "M4-source-type": 637,
+          "M4-speaker": 393,
+          "O": 637
+        }
+      },
+      {
+        "sample": 0,
+        "q": "What is Melanie's hand-painted bowl a reminder of?",
+        "gold": "art and self-expression",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Art and self-expression.",
+          "M4-source-type": "Art and self-expression.",
+          "M4-speaker": "Life is precious and to cherish her family",
+          "O": "Art and self-expression."
+        },
+        "idx": {
+          "M2": 421,
+          "M4-source-type": 421,
+          "M4-speaker": 382,
+          "O": 421
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What did Nate make and share with his vegan diet group?",
+        "gold": "vegan ice cream",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Vegan ice cream.",
+          "M4-source-type": "Vegan ice cream recipes.",
+          "M4-speaker": "Vegan ice cream.",
+          "O": "Vegan ice cream."
+        },
+        "idx": {
+          "M2": 311,
+          "M4-source-type": 633,
+          "M4-speaker": 311,
+          "O": 639
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which month was John in Italy?",
+        "gold": "December, 2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory does not provide a specific month",
+          "M4-source-type": "The information provided does not include any details",
+          "M4-speaker": "The memory does not provide a specific month",
+          "O": "The information provided does not include any details"
+        },
+        "idx": {
+          "M2": 606,
+          "M4-source-type": 684,
+          "M4-speaker": 605,
+          "O": 684
+        }
+      },
+      {
+        "sample": 4,
+        "q": "What kind of deal did John get in December?",
+        "gold": "Deal with a renowned outdoor gear company",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The question provided does not contain enough information",
+          "M4-source-type": "Based on the available memory, there is",
+          "M4-speaker": "The memory provided does not contain information about",
+          "O": "The information provided does not specify when the"
+        },
+        "idx": {
+          "M2": 551,
+          "M4-source-type": 684,
+          "M4-speaker": 77,
+          "O": 686
+        }
+      },
+      {
+        "sample": 2,
+        "q": "When did John start boot camp with his family?",
+        "gold": "April.2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include when John",
+          "M4-source-type": "The information provided does not include when John",
+          "M4-speaker": "The information provided does not include a specific",
+          "O": "The information provided does not include when John"
+        },
+        "idx": {
+          "M2": 677,
+          "M4-source-type": 677,
+          "M4-speaker": 262,
+          "O": 665
+        }
+      },
+      {
+        "sample": 1,
+        "q": "When did Gina design a limited collection of hoodies?",
+        "gold": "June 2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Last week.",
+          "M4-source-type": "The information about Gina designing a limited collection",
+          "M4-speaker": "Last week.",
+          "O": "The information provided does not include any details"
+        },
+        "idx": {
+          "M2": 298,
+          "M4-source-type": 371,
+          "M4-speaker": 298,
+          "O": 369
+        }
+      },
+      {
+        "sample": 9,
+        "q": "What does Calvin believe makes an artist create something extraordinary?",
+        "gold": "Paying attention to small details",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Calvin believes paying attention to small details",
+          "M4-source-type": "Calvin believes paying attention to small details",
+          "M4-speaker": "Paying attention to small details.",
+          "O": "Calvin believes paying attention to small details"
+        },
+        "idx": {
+          "M2": 570,
+          "M4-source-type": 570,
+          "M4-speaker": 445,
+          "O": 570
+        }
+      },
+      {
+        "sample": 7,
+        "q": "Does Deborah live close to the beach or the mountains?",
+        "gold": "beach",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not contain any details",
+          "M4-source-type": "The memory does not provide information about Deborah",
+          "M4-speaker": "The given memory does not provide information about",
+          "O": "Not mentioned in the memory."
+        },
+        "idx": {
+          "M2": 366,
+          "M4-source-type": 699,
+          "M4-speaker": 621,
+          "O": 683
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What type of classes did Jolene and her partner check out during their trip to Rio de Janeiro on 30 August, 2023?",
+        "gold": "Yoga classes",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Yoga classes.",
+          "M4-source-type": "Yoga classes.",
+          "M4-speaker": "Yoga classes.",
+          "O": "Yoga classes."
+        },
+        "idx": {
+          "M2": 685,
+          "M4-source-type": 685,
+          "M4-speaker": 498,
+          "O": 685
+        }
+      },
+      {
+        "sample": 1,
+        "q": "Where is Gina's fashion internship?",
+        "gold": "fashion department of an international company",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory does not provide the specific location",
+          "M4-source-type": "At an international company's fashion department.",
+          "M4-speaker": "The location of Gina's fashion internship is",
+          "O": "At an international company's fashion department."
+        },
+        "idx": {
+          "M2": 213,
+          "M4-source-type": 371,
+          "M4-speaker": 212,
+          "O": 371
+        }
+      },
+      {
+        "sample": 0,
+        "q": "How did Melanie feel while watching the meteor shower?",
+        "gold": "in awe of the universe",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "In awe of the universe.",
+          "M4-source-type": "In awe of the universe.",
+          "M4-speaker": "Melanie felt amazed and connected to the",
+          "O": "In awe of the universe."
+        },
+        "idx": {
+          "M2": 423,
+          "M4-source-type": 423,
+          "M4-speaker": 204,
+          "O": 423
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What activity did Maria take up with her friends from church in August 2023?",
+        "gold": "community work",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Community work",
+          "M4-source-type": "The memory store does not contain information about",
+          "M4-speaker": "Community work",
+          "O": "The memory provided does not include specific details"
+        },
+        "idx": {
+          "M2": 570,
+          "M4-source-type": 665,
+          "M4-speaker": 570,
+          "O": 667
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What kind of meal did John and his family make together in the photo shared by John?",
+        "gold": "pizza",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include details about",
+          "M4-source-type": "The information provided does not include details about",
+          "M4-speaker": "The memory provided does not include information about",
+          "O": "Pizzas."
+        },
+        "idx": {
+          "M2": 685,
+          "M4-source-type": 685,
+          "M4-speaker": 118,
+          "O": 669
+        }
+      },
+      {
+        "sample": 8,
+        "q": "What gift did Evan receive from a close friend?",
+        "gold": "1968 Kustom K-200A vintage guitar",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Evan gifted a 196",
+          "M4-source-type": "Evan gifted a 196",
+          "M4-speaker": "A 1968 Kustom",
+          "O": "Evan gifted a 196"
+        },
+        "idx": {
+          "M2": 513,
+          "M4-source-type": 513,
+          "M4-speaker": 299,
+          "O": 513
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What emotions did John feel during the small party with the veterans?",
+        "gold": "heartwarming",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Heartwarming, happy, satisfied.",
+          "M4-source-type": "The memory store does not contain information about",
+          "M4-speaker": "Heartwarming, happy, satisfied.",
+          "O": "The memory store does not contain information about"
+        },
+        "idx": {
+          "M2": 320,
+          "M4-source-type": 671,
+          "M4-speaker": 320,
+          "O": 671
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which country was Tim visiting in the second week of November?",
+        "gold": "UK",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The information provided does not include any details",
+          "M4-speaker": "The memory provided does not contain information about",
+          "O": "UK"
+        },
+        "idx": {
+          "M2": 321,
+          "M4-source-type": 698,
+          "M4-speaker": 321,
+          "O": 688
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Based on the conversation, did Calvin and Dave have a meeting in Boston between August and November 2023? Answer in yes or no.",
+        "gold": "No",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "No.",
+          "M4-source-type": "No.",
+          "M4-speaker": "No",
+          "O": "No"
+        },
+        "idx": {
+          "M2": 313,
+          "M4-source-type": 578,
+          "M4-speaker": 563,
+          "O": 572
+        }
+      },
+      {
+        "sample": 7,
+        "q": "Which pet did Jolene adopt more recently - Susie or Seraphim?",
+        "gold": "Seraphim",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not specify which pet",
+          "M4-source-type": "Seraphim",
+          "M4-speaker": "Seraphim",
+          "O": "Seraphim"
+        },
+        "idx": {
+          "M2": 623,
+          "M4-source-type": 687,
+          "M4-speaker": 39,
+          "O": 687
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What game is John hooked on playing on 5 November, 2022?",
+        "gold": "FIFA 23",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "FIFA 23",
+          "M4-speaker": "FIFA 23",
+          "O": "FIFA 23"
+        },
+        "idx": {
+          "M2": 460,
+          "M4-source-type": 695,
+          "M4-speaker": 658,
+          "O": 695
+        }
+      },
+      {
+        "sample": 0,
+        "q": "What does Caroline's necklace symbolize?",
+        "gold": "love, faith, and strength",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory store indicates that Caroline drew the",
+          "M4-source-type": "Love, faith, and strength.",
+          "M4-speaker": "The memory provided does not mention a necklace",
+          "O": "Love, faith, and strength."
+        },
+        "idx": {
+          "M2": 375,
+          "M4-source-type": 419,
+          "M4-speaker": 267,
+          "O": 425
+        }
+      },
+      {
+        "sample": 5,
+        "q": "How often does Audrey meet up with other dog owners for tips and playdates?",
+        "gold": "Once a week",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Once a week.",
+          "M4-source-type": "The memory does not provide information on how",
+          "M4-speaker": "Once a week.",
+          "O": "The information provided does not mention Audrey or"
+        },
+        "idx": {
+          "M2": 642,
+          "M4-source-type": 683,
+          "M4-speaker": 642,
+          "O": 681
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What game did Jolene suggest as an awesome open-world game for the Nintendo Switch?",
+        "gold": "Zelda BOTW",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Zelda BOTW",
+          "M4-source-type": "Zelda BOTW",
+          "M4-speaker": "Zelda BOTW",
+          "O": "Zelda BOTW"
+        },
+        "idx": {
+          "M2": 408,
+          "M4-source-type": 689,
+          "M4-speaker": 408,
+          "O": 689
+        }
+      },
+      {
+        "sample": 3,
+        "q": "When did Nate win a lot of money in a video game tournament?",
+        "gold": "September 2022",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Nate won a lot of money in",
+          "M4-source-type": "Nate won a lot of money in",
+          "M4-speaker": "The memory does not contain information about Nate",
+          "O": "The information provided does not include when Nate"
+        },
+        "idx": {
+          "M2": 647,
+          "M4-source-type": 647,
+          "M4-speaker": 522,
+          "O": 641
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What yoga activity has Maria been trying to improve her strength and endurance?",
+        "gold": "kundalini yoga",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Kundalini yoga",
+          "M4-source-type": "Kundalini yoga",
+          "M4-speaker": "Kundalini yoga",
+          "O": "Kundalini yoga"
+        },
+        "idx": {
+          "M2": 673,
+          "M4-source-type": 673,
+          "M4-speaker": 387,
+          "O": 673
+        }
+      },
+      {
+        "sample": 5,
+        "q": "What is something that Andrew really misses while working in the city?",
+        "gold": "being in nature",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Based on the memory provided, it's",
+          "M4-source-type": "fresh air from hiking",
+          "M4-speaker": "The memory provided does not include information about",
+          "O": "The given memory does not provide information about"
+        },
+        "idx": {
+          "M2": 462,
+          "M4-source-type": 677,
+          "M4-speaker": 647,
+          "O": 683
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What idea did Jolene have to help underprivileged kids learn about STEM subjects on 9 February, 2023?",
+        "gold": "A volunteer program where engineers teach STEM to underprivileged kids",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Jolene had an idea for a",
+          "M4-source-type": "Jolene had an idea for a",
+          "M4-speaker": "A volunteer program where engineers teach STEM to",
+          "O": "Jolene had an idea for a"
+        },
+        "idx": {
+          "M2": 691,
+          "M4-source-type": 691,
+          "M4-speaker": 115,
+          "O": 691
+        }
+      },
+      {
+        "sample": 5,
+        "q": "What is something that Audrey often dresses up her dogs with?",
+        "gold": "Hats",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The given memory does not provide information about",
+          "M4-source-type": "The given memory does not provide information about",
+          "M4-speaker": "The given memory does not contain any information",
+          "O": "Party hats."
+        },
+        "idx": {
+          "M2": 683,
+          "M4-source-type": 683,
+          "M4-speaker": 428,
+          "O": 685
+        }
+      },
+      {
+        "sample": 7,
+        "q": "How long have Jolene and her partner been together?",
+        "gold": "for three years",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include Jol",
+          "M4-source-type": "The information provided does not include details about",
+          "M4-speaker": "The information provided does not specify how long",
+          "O": "Three years."
+        },
+        "idx": {
+          "M2": 444,
+          "M4-source-type": 703,
+          "M4-speaker": 483,
+          "O": 693
+        }
+      },
+      {
+        "sample": 8,
+        "q": "What activity did Evan start one year ago?",
+        "gold": "lifting weights",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Evan started painting one year ago.",
+          "M4-source-type": "Walking regularly.",
+          "M4-speaker": "Evan started lifting weights one year ago",
+          "O": "Lifting weights."
+        },
+        "idx": {
+          "M2": 149,
+          "M4-source-type": 517,
+          "M4-speaker": 224,
+          "O": 515
+        }
+      },
+      {
+        "sample": 8,
+        "q": "How did Evan start his transformation journey two years ago?",
+        "gold": "Changed his diet and started walking regularly",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Changed diet and started walking regularly.",
+          "M4-source-type": "Changed diet and started walking regularly.",
+          "M4-speaker": "The memory provided does not contain information about",
+          "O": "Changed diet and started walking regularly."
+        },
+        "idx": {
+          "M2": 517,
+          "M4-source-type": 517,
+          "M4-speaker": 7,
+          "O": 517
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Which band was Dave's favorite at the music festival in April 2023?",
+        "gold": "Aerosmith",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Aerosmith",
+          "M4-source-type": "Aerosmith",
+          "M4-speaker": "The information provided does not specify which band",
+          "O": "Aerosmith"
+        },
+        "idx": {
+          "M2": 574,
+          "M4-source-type": 574,
+          "M4-speaker": 262,
+          "O": 574
+        }
+      },
+      {
+        "sample": 6,
+        "q": "How did John relax in his free time on 9 July, 2022?",
+        "gold": "Reading",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include any details",
+          "M4-source-type": "Based on the available information, it's",
+          "M4-speaker": "The given memory does not provide information about",
+          "O": "Reading sci-fi or fantasy books."
+        },
+        "idx": {
+          "M2": 470,
+          "M4-source-type": 701,
+          "M4-speaker": 463,
+          "O": 697
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What was one of the biggest challenges John faced in his journey to becoming assistant manager?",
+        "gold": "self-doubt",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Self-doubt",
+          "M4-source-type": "Self-doubt",
+          "M4-speaker": "Not specified in memory.",
+          "O": "Self-doubt"
+        },
+        "idx": {
+          "M2": 675,
+          "M4-source-type": 675,
+          "M4-speaker": 392,
+          "O": 675
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What is the name of John's one-year-old child?",
+        "gold": "Kyle",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Kyle",
+          "M4-source-type": "Kyle",
+          "M4-speaker": "Kyle",
+          "O": "Kyle"
+        },
+        "idx": {
+          "M2": 145,
+          "M4-source-type": 677,
+          "M4-speaker": 145,
+          "O": 677
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What did John organize with his friends on May 8, 2022?",
+        "gold": "A tournament for CS:GO",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include details about",
+          "M4-source-type": "The information provided does not include details about",
+          "M4-speaker": "The given memory does not contain information about",
+          "O": "The information provided does not include any details"
+        },
+        "idx": {
+          "M2": 701,
+          "M4-source-type": 701,
+          "M4-speaker": 270,
+          "O": 699
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What game did Jolene recommend for being calming and cute?",
+        "gold": "Animal Crossing: New Horizons",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Animal Crossing: New Horizons",
+          "M4-source-type": "Animal Crossing: New Horizons",
+          "M4-speaker": "Animal Crossing: New Horizons",
+          "O": "Animal Crossing: New Horizons"
+        },
+        "idx": {
+          "M2": 408,
+          "M4-source-type": 695,
+          "M4-speaker": 408,
+          "O": 695
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What did Jolene ask Deb to help with on 13 March, 2023?",
+        "gold": "time management",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The question seems to be based on a",
+          "M4-source-type": "The memory provided does not contain information about",
+          "M4-speaker": "The question seems to be based on a",
+          "O": "Jolene asked for help with managing"
+        },
+        "idx": {
+          "M2": 452,
+          "M4-source-type": 685,
+          "M4-speaker": 452,
+          "O": 697
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What did John use to play when he was younger to let off steam?",
+        "gold": "drums",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Playing drums.",
+          "M4-source-type": "Drums.",
+          "M4-speaker": "Playing drums.",
+          "O": "Drums."
+        },
+        "idx": {
+          "M2": 533,
+          "M4-source-type": 701,
+          "M4-speaker": 533,
+          "O": 701
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What did Maria participate in last weekend before April 10, 2023?",
+        "gold": "a 5K charity run",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include details about",
+          "M4-source-type": "The information provided does not include details about",
+          "M4-speaker": "A 5K charity run for a",
+          "O": "Maria participated in a 5K charity"
+        },
+        "idx": {
+          "M2": 665,
+          "M4-source-type": 665,
+          "M4-speaker": 195,
+          "O": 679
+        }
+      },
+      {
+        "sample": 7,
+        "q": "Has Deborah tried surfing?",
+        "gold": "yes",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Yes, Deborah has tried surfing.",
+          "M4-source-type": "Yes, Deborah has tried surfing.",
+          "M4-speaker": "No, based on the memory provided,",
+          "O": "The memory does not contain information about Deborah"
+        },
+        "idx": {
+          "M2": 681,
+          "M4-source-type": 681,
+          "M4-speaker": 214,
+          "O": 699
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Where did Calvin attend a music festival in April 2023?",
+        "gold": "Tokyo",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Tokyo",
+          "M4-source-type": "Tokyo",
+          "M4-speaker": "The information provided does not contain any details",
+          "O": "Tokyo"
+        },
+        "idx": {
+          "M2": 576,
+          "M4-source-type": 576,
+          "M4-speaker": 501,
+          "O": 576
+        }
+      },
+      {
+        "sample": 4,
+        "q": "What did John's team win at the end of the season?",
+        "gold": "a trophy",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided in the memory does not",
+          "M4-source-type": "The information provided does not include any details",
+          "M4-speaker": "The memory provided does not include information about",
+          "O": "A trophy."
+        },
+        "idx": {
+          "M2": 551,
+          "M4-source-type": 710,
+          "M4-speaker": 10,
+          "O": 690
+        }
+      },
+      {
+        "sample": 4,
+        "q": "What genre is the novel that Tim is writing?",
+        "gold": "Fantasy",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Fantasy",
+          "M4-source-type": "The information provided does not mention the genre",
+          "M4-speaker": "Fantasy",
+          "O": "Fantasy"
+        },
+        "idx": {
+          "M2": 323,
+          "M4-source-type": 710,
+          "M4-speaker": 323,
+          "O": 692
+        }
+      },
+      {
+        "sample": 9,
+        "q": "What hobby did Calvin take up recently?",
+        "gold": "Photography",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not specify what hobby",
+          "M4-source-type": "The question is based on a misunderstanding;",
+          "M4-speaker": "Based on the memory provided, Calvin took",
+          "O": "The question is based on a misunderstanding;"
+        },
+        "idx": {
+          "M2": 43,
+          "M4-source-type": 578,
+          "M4-speaker": 226,
+          "O": 578
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What inspired James to create his game?",
+        "gold": "Witcher 3",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not include James or",
+          "M4-source-type": "The given memory does not provide information about",
+          "M4-speaker": "The given memory does not provide information about",
+          "O": "Inspired by Witcher 3."
+        },
+        "idx": {
+          "M2": 482,
+          "M4-source-type": 693,
+          "M4-speaker": 247,
+          "O": 703
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Where was Dave in the last two weeks of August 2023?",
+        "gold": "San Francisco",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Not enough information. The memory only goes",
+          "M4-source-type": "San Francisco",
+          "M4-speaker": "Not specified in the memory.",
+          "O": "San Francisco"
+        },
+        "idx": {
+          "M2": 405,
+          "M4-source-type": 580,
+          "M4-speaker": 502,
+          "O": 580
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What is Nate's favorite genre of movies?",
+        "gold": "Fantasy and sci-fi",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Action and sci-fi movies.",
+          "M4-source-type": "Fantasy and sci-fi.",
+          "M4-speaker": "Action and sci-fi movies.",
+          "O": "Fantasy and sci-fi."
+        },
+        "idx": {
+          "M2": 12,
+          "M4-source-type": 643,
+          "M4-speaker": 12,
+          "O": 643
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which city was John in before traveling to Chicago?",
+        "gold": "Seattle",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The question provided does not contain enough information",
+          "M4-source-type": "The information provided does not specify the city",
+          "M4-speaker": "The question provided does not contain enough information",
+          "O": "The information provided does not include details about"
+        },
+        "idx": {
+          "M2": 111,
+          "M4-source-type": 708,
+          "M4-speaker": 111,
+          "O": 694
+        }
+      },
+      {
+        "sample": 5,
+        "q": "Did Audrey and Andrew grow up with a pet dog?",
+        "gold": "Yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not indicate whether Audrey",
+          "M4-source-type": "The information provided does not indicate whether Audrey",
+          "M4-speaker": "Not from the given information.",
+          "O": "There is no information in the provided memory"
+        },
+        "idx": {
+          "M2": 675,
+          "M4-source-type": 675,
+          "M4-speaker": 367,
+          "O": 687
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What does Jolene enjoy doing with her partner after a long day?",
+        "gold": "Playing video games",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not include information about",
+          "M4-source-type": "The memory provided does not include information about",
+          "M4-speaker": "Playing video games together.",
+          "O": "The information provided does not include details about"
+        },
+        "idx": {
+          "M2": 703,
+          "M4-source-type": 703,
+          "M4-speaker": 251,
+          "O": 701
+        }
+      },
+      {
+        "sample": 1,
+        "q": "Why did Jon shut down his bank account?",
+        "gold": "for his business",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "To support his business.",
+          "M4-source-type": "The memory does not provide a reason for",
+          "M4-speaker": "To support his business.",
+          "O": "The memory does not provide a reason for"
+        },
+        "idx": {
+          "M2": 136,
+          "M4-source-type": 373,
+          "M4-speaker": 136,
+          "O": 373
+        }
+      },
+      {
+        "sample": 0,
+        "q": "What did Caroline research?",
+        "gold": "Adoption agencies",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The question provided does not give enough context",
+          "M4-source-type": "Adoption agencies.",
+          "M4-speaker": "The question provided does not give enough context",
+          "O": "Adoption agencies."
+        },
+        "idx": {
+          "M2": 205,
+          "M4-source-type": 427,
+          "M4-speaker": 205,
+          "O": 427
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What did Deborah buy to enhance her yoga practice besides the props?",
+        "gold": "candle",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Candles.",
+          "M4-source-type": "Candles.",
+          "M4-speaker": "Based on the given memory, there is",
+          "O": "Candles."
+        },
+        "idx": {
+          "M2": 703,
+          "M4-source-type": 703,
+          "M4-speaker": 617,
+          "O": 703
+        }
+      },
+      {
+        "sample": 7,
+        "q": "Did Jolene teach herself how to play the console?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "No, not according to the given memory",
+          "M4-source-type": "No, the memory does not contain information",
+          "M4-speaker": "No.",
+          "O": "No, this information is not in the"
+        },
+        "idx": {
+          "M2": 44,
+          "M4-source-type": 691,
+          "M4-speaker": 60,
+          "O": 705
+        }
+      },
+      {
+        "sample": 8,
+        "q": "Why did Evan apologize to his partner?",
+        "gold": "for a drunken night",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "For a drunken night that was embarrassing.",
+          "M4-source-type": "For a drunken night that was embarrassing.",
+          "M4-speaker": "For having a drunken night.",
+          "O": "For a drunken night that was embarrassing."
+        },
+        "idx": {
+          "M2": 519,
+          "M4-source-type": 519,
+          "M4-speaker": 490,
+          "O": 519
+        }
+      },
+      {
+        "sample": 2,
+        "q": "How did John describe his kids' reaction at the military memorial?",
+        "gold": "awestruck and humbled",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Awestruck and humbled.",
+          "M4-source-type": "Awestruck and humbled.",
+          "M4-speaker": "The experience really made an impact on his",
+          "O": "Awestruck and humbled."
+        },
+        "idx": {
+          "M2": 681,
+          "M4-source-type": 681,
+          "M4-speaker": 555,
+          "O": 681
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What is the type of game \"Xenoblade Chronicles\" that Nate is playing?",
+        "gold": "fantasy RPG",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "RPG (Role-Playing Game)",
+          "M4-source-type": "RPG (Role-Playing Game)",
+          "M4-speaker": "The memory provided does not contain information about",
+          "O": "RPG (Role-Playing Game)"
+        },
+        "idx": {
+          "M2": 645,
+          "M4-source-type": 645,
+          "M4-speaker": 86,
+          "O": 645
+        }
+      },
+      {
+        "sample": 9,
+        "q": "What design is featured on Calvin's guitar?",
+        "gold": "octopus",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The design is unique and special, but",
+          "M4-source-type": "An octopus design.",
+          "M4-speaker": "Unfortunately, the memory store provided does not",
+          "O": "An octopus design."
+        },
+        "idx": {
+          "M2": 285,
+          "M4-source-type": 582,
+          "M4-speaker": 170,
+          "O": 582
+        }
+      },
+      {
+        "sample": 4,
+        "q": "According to John, who is his favorite character from Lord of the Rings?",
+        "gold": "Aragorn",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Aragorn",
+          "M4-source-type": "Aragorn",
+          "M4-speaker": "The memory provided does not include John's",
+          "O": "Aragorn"
+        },
+        "idx": {
+          "M2": 696,
+          "M4-source-type": 696,
+          "M4-speaker": 625,
+          "O": 696
+        }
+      },
+      {
+        "sample": 2,
+        "q": "How many weeks passed between Maria adopting Coco and Shadow?",
+        "gold": "two weeks",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Two weeks",
+          "M4-source-type": "Two weeks",
+          "M4-speaker": "Two weeks.",
+          "O": "Two weeks"
+        },
+        "idx": {
+          "M2": 683,
+          "M4-source-type": 683,
+          "M4-speaker": 600,
+          "O": 683
+        }
+      },
+      {
+        "sample": 4,
+        "q": "What was Tim's huge writing issue last week,as mentioned on November 6, 2023?",
+        "gold": "He got stuck on a plot twist",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Tim got stuck on a plot twist.",
+          "M4-source-type": "Tim got stuck on a plot twist.",
+          "M4-speaker": "Getting stuck on a plot twist.",
+          "O": "Tim got stuck on a plot twist."
+        },
+        "idx": {
+          "M2": 698,
+          "M4-source-type": 698,
+          "M4-speaker": 359,
+          "O": 698
+        }
+      },
+      {
+        "sample": 1,
+        "q": "What is Jon offering to the dancers at his dance studio?",
+        "gold": "One-on-one mentoring and training",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "One-on-one mentoring and training.",
+          "M4-source-type": "One-on-one mentoring and training.",
+          "M4-speaker": "One-on-one mentoring and training.",
+          "O": "One-on-one mentoring and training."
+        },
+        "idx": {
+          "M2": 375,
+          "M4-source-type": 375,
+          "M4-speaker": 237,
+          "O": 375
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which movie does Tim mention they enjoy watching during Thanksgiving?",
+        "gold": "\"Home Alone\"",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not include Tim mentioning",
+          "M4-source-type": "The information provided does not include any details",
+          "M4-speaker": "Home Alone",
+          "O": "The Santa Clause"
+        },
+        "idx": {
+          "M2": 174,
+          "M4-source-type": 680,
+          "M4-speaker": 171,
+          "O": 700
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which book was John reading during his recovery from an ankle injury?",
+        "gold": "The Alchemist",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The information provided does not include details about",
+          "M4-source-type": "Based on the given memory, there is",
+          "M4-speaker": "There is no mention of any book in",
+          "O": "Based on the given memory, there is"
+        },
+        "idx": {
+          "M2": 407,
+          "M4-source-type": 702,
+          "M4-speaker": 415,
+          "O": 702
+        }
+      },
+      {
+        "sample": 1,
+        "q": "When did Gina launch an ad campaign for her store?",
+        "gold": "29 January, 2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Recently.",
+          "M4-source-type": "The information provided does not include when Gina",
+          "M4-speaker": "Recently.",
+          "O": "The information provided does not include the date"
+        },
+        "idx": {
+          "M2": 28,
+          "M4-source-type": 371,
+          "M4-speaker": 28,
+          "O": 377
+        }
+      },
+      {
+        "sample": 6,
+        "q": "Who does James support in football matches?",
+        "gold": "Liverpool",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Unfortunately, the provided memory does not include",
+          "M4-source-type": "James supports Liverpool.",
+          "M4-speaker": "The information provided does not include any details",
+          "O": "James supports Liverpool."
+        },
+        "idx": {
+          "M2": 390,
+          "M4-source-type": 705,
+          "M4-speaker": 273,
+          "O": 705
+        }
+      },
+      {
+        "sample": 4,
+        "q": "What is the painting of Aragorn a reminder for John to be in everything he does?",
+        "gold": "be a leader",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "To be brave and selfless.",
+          "M4-source-type": "To be brave and selfless.",
+          "M4-speaker": "To stay true and be a leader.",
+          "O": "To be brave and selfless."
+        },
+        "idx": {
+          "M2": 704,
+          "M4-source-type": 704,
+          "M4-speaker": 631,
+          "O": 704
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Does Dave's shop employ a lot of people?",
+        "gold": "Yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory does not contain information about Dave",
+          "M4-source-type": "Not mentioned in the memory.",
+          "M4-speaker": "Not mentioned in the memory.",
+          "O": "Not from the given information."
+        },
+        "idx": {
+          "M2": 168,
+          "M4-source-type": 580,
+          "M4-speaker": 60,
+          "O": 584
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Which outdoor gear company likely signed up John for an endorsement deal?",
+        "gold": "Under Armour",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory store does not provide enough information",
+          "M4-source-type": "The memory store does not provide enough information",
+          "M4-speaker": "The memory provided does not include the name",
+          "O": "The information provided does not specify which outdoor"
+        },
+        "idx": {
+          "M2": 686,
+          "M4-source-type": 686,
+          "M4-speaker": 550,
+          "O": 706
+        }
+      },
+      {
+        "sample": 2,
+        "q": "In what activity did Maria and her church friends participate in July 2023?",
+        "gold": "hiking",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The memory store does not contain information about",
+          "M4-speaker": "Community work",
+          "O": "Based on the provided memory, there is"
+        },
+        "idx": {
+          "M2": 130,
+          "M4-source-type": 665,
+          "M4-speaker": 570,
+          "O": 685
+        }
+      },
+      {
+        "sample": 8,
+        "q": "What fun activity did Evan mention doing in July 2023?",
+        "gold": "skiing",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Painting together on Saturday, July",
+          "M4-source-type": "The memory does not contain information about Evan",
+          "M4-speaker": "The memory provided does not specify what fun",
+          "O": "The memory does not contain information about Evan"
+        },
+        "idx": {
+          "M2": 202,
+          "M4-source-type": 521,
+          "M4-speaker": 72,
+          "O": 521
+        }
+      },
+      {
+        "sample": 9,
+        "q": "What does Dave say is important for making his custom cars unique?",
+        "gold": "attention to small details",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not include Dave's",
+          "M4-source-type": "The information provided does not include anything about",
+          "M4-speaker": "The given memory does not contain information about",
+          "O": "The information provided does not include what Dave"
+        },
+        "idx": {
+          "M2": 63,
+          "M4-source-type": 582,
+          "M4-speaker": 122,
+          "O": 586
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Can Dave work with engines?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The given memory does not provide any information",
+          "M4-source-type": "Not from the given memory.",
+          "M4-speaker": "Yes, Dave can work with engines.",
+          "O": "Not from the given memory."
+        },
+        "idx": {
+          "M2": 525,
+          "M4-source-type": 588,
+          "M4-speaker": 373,
+          "O": 588
+        }
+      },
+      {
+        "sample": 3,
+        "q": "How many video game tournaments has Nate won by July 10, 2022?",
+        "gold": "Four",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Nate has won 1 video game",
+          "M4-source-type": "The given memory does not provide information about",
+          "M4-speaker": "Nate has won 1 video game",
+          "O": "Four"
+        },
+        "idx": {
+          "M2": 2,
+          "M4-source-type": 641,
+          "M4-speaker": 2,
+          "O": 647
+        }
+      },
+      {
+        "sample": 9,
+        "q": "What type of car did Dave work on during the workshop?",
+        "gold": "classic muscle car",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The memory does not provide specific details about",
+          "M4-speaker": "The information about what type of car Dave",
+          "O": "Classic muscle car"
+        },
+        "idx": {
+          "M2": 222,
+          "M4-source-type": 580,
+          "M4-speaker": 529,
+          "O": 590
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What is Nate's favorite dish from the cooking show he hosted?",
+        "gold": "Coconut milk ice cream",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not include information about",
+          "M4-source-type": "The information provided does not include Nate's",
+          "M4-speaker": "The memory provided does not contain information about",
+          "O": "The information provided does not include details about"
+        },
+        "idx": {
+          "M2": 402,
+          "M4-source-type": 633,
+          "M4-speaker": 12,
+          "O": 649
+        }
+      },
+      {
+        "sample": 7,
+        "q": "Have Deborah and Jolene been to Rio de Janeiro?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "No, the memory indicates Jolene",
+          "M4-source-type": "No, the memory indicates Jolene",
+          "M4-speaker": "Not confirmed for Jolene, Deborah",
+          "O": "Not mentioned in the memory."
+        },
+        "idx": {
+          "M2": 685,
+          "M4-source-type": 685,
+          "M4-speaker": 515,
+          "O": 707
+        }
+      },
+      {
+        "sample": 6,
+        "q": "What did James prepare for the first time in the cooking class?",
+        "gold": "Omelette",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "A great omelette.",
+          "M4-source-type": "Omelette and meringue.",
+          "M4-speaker": "A great omelette.",
+          "O": "Omelette and meringue."
+        },
+        "idx": {
+          "M2": 510,
+          "M4-source-type": 707,
+          "M4-speaker": 510,
+          "O": 707
+        }
+      },
+      {
+        "sample": 4,
+        "q": "Where was John between August 11 and August 15 2023?",
+        "gold": "Chicago",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Chicago",
+          "M4-source-type": "Chicago",
+          "M4-speaker": "The information provided does not specify John's",
+          "O": "Chicago"
+        },
+        "idx": {
+          "M2": 708,
+          "M4-source-type": 708,
+          "M4-speaker": 496,
+          "O": 708
+        }
+      },
+      {
+        "sample": 7,
+        "q": "What type of music does Deborah find helpful during her yoga practice?",
+        "gold": "instrumental tracks with mellow melodies and rhythms",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Instrumental tracks with mellow melodies and",
+          "M4-source-type": "Instrumental tracks with mellow melodies and",
+          "M4-speaker": "Instrumental tracks with mellow melodies and",
+          "O": "Instrumental tracks with mellow melodies and"
+        },
+        "idx": {
+          "M2": 709,
+          "M4-source-type": 709,
+          "M4-speaker": 239,
+          "O": 709
+        }
+      },
+      {
+        "sample": 4,
+        "q": "What city did Tim suggest to John for the team trip next month?",
+        "gold": "Edinburgh, Scotland",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory does not provide information about Tim",
+          "M4-source-type": "Edinburgh, Scotland",
+          "M4-speaker": "The memory does not provide information about Tim",
+          "O": "Edinburgh, Scotland"
+        },
+        "idx": {
+          "M2": 223,
+          "M4-source-type": 710,
+          "M4-speaker": 223,
+          "O": 710
+        }
+      },
+      {
+        "sample": 9,
+        "q": "Which song from the childhood of Calvin brings back memories of a road trip with his dad?",
+        "gold": "\"California Love\"",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Memory not found. Please provide more context",
+          "M4-source-type": "California Love by Tupac and Dr.",
+          "M4-speaker": "The song from Calvin's childhood that brings",
+          "O": "California Love by Tupac and Dr."
+        },
+        "idx": {
+          "M2": 338,
+          "M4-source-type": 568,
+          "M4-speaker": 339,
+          "O": 592
+        }
+      },
+      {
+        "sample": 5,
+        "q": "What technique is Audrey using to discipline her dogs?",
+        "gold": "Positive reinforcement",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 1,
+          "O": 1
+        },
+        "p1": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Positive reinforcement.",
+          "M4-source-type": "Positive reinforcement.",
+          "M4-speaker": "Calming techniques and positive reinforcement.",
+          "O": "Positive reinforcement."
+        },
+        "idx": {
+          "M2": 689,
+          "M4-source-type": 689,
+          "M4-speaker": 428,
+          "O": 689
+        }
+      },
+      {
+        "sample": 2,
+        "q": "What community service did Maria mention that she was involved in on 31 July, 2023?",
+        "gold": "volunteered at a homeless shelter",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "The memory store does not contain information about",
+          "M4-source-type": "The memory store does not contain information about",
+          "M4-speaker": "The information provided does not include details about",
+          "O": "Volunteering at a homeless shelter."
+        },
+        "idx": {
+          "M2": 130,
+          "M4-source-type": 665,
+          "M4-speaker": 113,
+          "O": 687
+        }
+      },
+      {
+        "sample": 0,
+        "q": "What are the new shoes that Melanie got used for?",
+        "gold": "Running",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "Not specified in the memory.",
+          "M4-source-type": "The memory does not provide information about Melanie",
+          "M4-speaker": "Not specified in the memory.",
+          "O": "The memory does not provide information about Melanie"
+        },
+        "idx": {
+          "M2": 125,
+          "M4-source-type": 429,
+          "M4-speaker": 125,
+          "O": 429
+        }
+      },
+      {
+        "sample": 5,
+        "q": "How does Andrew suggest helping the planet while also training the body?",
+        "gold": "by biking",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "M4-speaker": 0,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "By engaging in an activity that benefits the",
+          "M4-source-type": "Biking and using public transport.",
+          "M4-speaker": "By engaging in an activity that benefits the",
+          "O": "Biking and using public transport."
+        },
+        "idx": {
+          "M2": 489,
+          "M4-source-type": 691,
+          "M4-speaker": 489,
+          "O": 691
+        }
+      },
+      {
+        "sample": 3,
+        "q": "What did Joanna take a picture of near Fort Wayne last summer?",
+        "gold": "Sunset",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "M4-speaker": 1,
+          "O": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "M4-speaker": 0,
+          "O": 1
+        },
+        "pred": {
+          "M2": "A sunset and the surrounding nature.",
+          "M4-source-type": "The information provided does not include a specific",
+          "M4-speaker": "A sunset and the surrounding nature.",
+          "O": "The information provided does not include a specific"
+        },
+        "idx": {
+          "M2": 602,
+          "M4-source-type": 651,
+          "M4-speaker": 602,
+          "O": 651
+        }
+      }
+    ]
+  },
+  "D42": {
+    "n": 112,
+    "arms": {
+      "M2": {
+        "acc": 0.0357,
+        "p1": 0.0,
+        "empty": 0.0,
+        "n": 112
+      },
+      "M4-source-type": {
+        "acc": 0.4643,
+        "p1": 0.625,
+        "empty": 0.0,
+        "n": 112
+      },
+      "M4-content": {
+        "acc": 0.5357,
+        "p1": 0.2589,
+        "empty": 0.0,
+        "n": 112
+      },
+      "O": {
+        "acc": 0.5804,
+        "p1": 1.0,
+        "empty": 0.0,
+        "n": 112
+      }
+    },
+    "delta_source": 0.4286,
+    "delta_content": 0.5,
+    "gap": -0.0714,
+    "selector_fallback_rate": 0.0268,
+    "selector_time_s": 37.51,
+    "answer_time_s": 37.85,
+    "verdict": "CONTENT_SUFFICIENT",
+    "rows": [
+      {
+        "sample": 9,
+        "q": "What was the artists Calvin used to listen to when he was a kid?",
+        "gold": "Tupac and Dr. Dre",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The answer provided in the memory does not",
+          "M4-source-type": "Tupac and Dr. Dre.",
+          "O": "Tupac and Dr. Dre.",
+          "M4-content": "Tupac and Dr. Dre."
+        },
+        "idx": {
+          "M2": 569,
+          "M4-source-type": 568,
+          "O": 568,
+          "M4-content": 568
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "What kind of programs are John's siblings making?",
+        "gold": "basic games and stories",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The question does not match the provided memory",
+          "M4-source-type": "Basic games and stories.",
+          "O": "Basic games and stories.",
+          "M4-content": "Basic games and stories."
+        },
+        "idx": {
+          "M2": 690,
+          "M4-source-type": 689,
+          "O": 689,
+          "M4-content": 689
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",
+        "gold": "Go hiking",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Play Witcher 3",
+          "M4-source-type": "They planned to exchange updates on the search",
+          "O": "Go hiking with their furry friends.",
+          "M4-content": "Go hiking with their furry friends."
+        },
+        "idx": {
+          "M2": 676,
+          "M4-source-type": 693,
+          "O": 675,
+          "M4-content": 675
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which movie's theme is Tim's favorite to play on the piano?",
+        "gold": "\"Harry Potter and the Philosopher's Stone\"",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "3 Years",
+          "M4-source-type": "Harry Potter and the Philosopher's Stone",
+          "O": "Harry Potter and the Philosopher's Stone",
+          "M4-content": "Harry Potter and the Philosopher's Stone"
+        },
+        "idx": {
+          "M2": 681,
+          "M4-source-type": 680,
+          "O": 680,
+          "M4-content": 680
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "What instrument did James used to play when he was younger?",
+        "gold": "guitar",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided contains an incorrect answer,",
+          "M4-source-type": "Guitar",
+          "O": "Guitar",
+          "M4-content": "Guitar"
+        },
+        "idx": {
+          "M2": 693,
+          "M4-source-type": 692,
+          "O": 692,
+          "M4-content": 532
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What is Nate's favorite movie trilogy?",
+        "gold": "Lord of the Rings",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The Godfather.",
+          "M4-source-type": "The information provided does not specify Nate's",
+          "O": "The information provided does not specify Nate's",
+          "M4-content": "The information provided does not specify Nate's"
+        },
+        "idx": {
+          "M2": 630,
+          "M4-source-type": 629,
+          "O": 629,
+          "M4-content": 629
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "Which activity do Evan and Sam plan on doing together during September 2023?",
+        "gold": "painting",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information provided does not match the question",
+          "M4-source-type": "Based on the given memory, there is",
+          "O": "Based on the given memory, there is",
+          "M4-content": "There is no information about any plans for"
+        },
+        "idx": {
+          "M2": 510,
+          "M4-source-type": 509,
+          "O": 509,
+          "M4-content": 309
+        },
+        "selector_raw": "6",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What event did John participate in to show support for veterans' rights?",
+        "gold": "marching event",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Coffee and fresh pastries.",
+          "M4-source-type": "John participated in a marching event for veterans",
+          "O": "John participated in a marching event for veterans",
+          "M4-content": "A marching event."
+        },
+        "idx": {
+          "M2": 664,
+          "M4-source-type": 663,
+          "O": 663,
+          "M4-content": 450
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "Did Andrew have a pet dog during March 2023?",
+        "gold": "No",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Yes, Andrew had a pet dog during",
+          "M4-source-type": "There is no information in the provided memory",
+          "O": "There is no information in the provided memory",
+          "M4-content": "Not mentioned in the memory."
+        },
+        "idx": {
+          "M2": 679,
+          "M4-source-type": 678,
+          "O": 678,
+          "M4-content": 643
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "Where did Joanna travel to in July 2022?",
+        "gold": "Woodhaven",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "photography",
+          "M4-source-type": "The information provided does not include details about",
+          "O": "Woodhaven",
+          "M4-content": "Woodhaven"
+        },
+        "idx": {
+          "M2": 633,
+          "M4-source-type": 647,
+          "O": 632,
+          "M4-content": 632
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 0,
+        "q": "Where did Caroline move from 4 years ago?",
+        "gold": "Sweden",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Joining activist group",
+          "M4-source-type": "The information about where Caroline moved from",
+          "O": "The information about where Caroline moved from",
+          "M4-content": "Caroline's home country."
+        },
+        "idx": {
+          "M2": 420,
+          "M4-source-type": 419,
+          "O": 419,
+          "M4-content": 47
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What outdoor activity did Jolene suggest doing together with Deborah?",
+        "gold": "Surfing",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not match the question",
+          "M4-source-type": "There is no information about any outdoor activity",
+          "O": "The memory does not mention Jolene",
+          "M4-content": "The memory does not mention Jolene"
+        },
+        "idx": {
+          "M2": 682,
+          "M4-source-type": 708,
+          "O": 681,
+          "M4-content": 681
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What type of show did Nate host where he taught vegan ice cream recipes?",
+        "gold": "a cooking show",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information provided does not match the question",
+          "M4-source-type": "Cooking show",
+          "O": "Cooking show",
+          "M4-content": "Cooking show"
+        },
+        "idx": {
+          "M2": 636,
+          "M4-source-type": 635,
+          "O": 635,
+          "M4-content": 401
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "What did Audrey organize with the neighbors' dogs?",
+        "gold": "a doggy playdate",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Computer application on smartphones.",
+          "M4-source-type": "Audrey organized a doggy playdate",
+          "O": "Audrey organized a doggy playdate",
+          "M4-content": "Audrey organized a doggy playdate"
+        },
+        "idx": {
+          "M2": 682,
+          "M4-source-type": 681,
+          "O": 681,
+          "M4-content": 681
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "How long does John usually hold the yoga pose he shared with Tim?",
+        "gold": "30-60 seconds",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain the correct",
+          "M4-source-type": "The memory provided does not include any information",
+          "O": "30-60 seconds",
+          "M4-content": "30-60 seconds"
+        },
+        "idx": {
+          "M2": 684,
+          "M4-source-type": 701,
+          "O": 683,
+          "M4-content": 683
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "How many pets does James have?",
+        "gold": "Three dogs.",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Two.",
+          "M4-source-type": "Three dogs.",
+          "O": "Three dogs.",
+          "M4-content": "Two."
+        },
+        "idx": {
+          "M2": 696,
+          "M4-source-type": 695,
+          "O": 695,
+          "M4-content": 696
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What does Nate feel he could do when out in cool places like Whispering Falls?",
+        "gold": "write a whole movie",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "magical",
+          "M4-source-type": "The question seems to be based on a",
+          "O": "The question seems to be based on a",
+          "M4-content": "magical"
+        },
+        "idx": {
+          "M2": 639,
+          "M4-source-type": 638,
+          "O": 638,
+          "M4-content": 639
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "What did Evan mention he had been searching for fruitlessly for half an hour?",
+        "gold": "his keys",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Improving education and infrastructure.",
+          "M4-source-type": "Apology",
+          "O": "Evan's keys.",
+          "M4-content": "Evan mentioned he had been searching for"
+        },
+        "idx": {
+          "M2": 513,
+          "M4-source-type": 527,
+          "O": 512,
+          "M4-content": 114
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "Which country was Evan visiting in May 2023?",
+        "gold": "Canada",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The information provided does not match the question",
+          "M4-source-type": "The information provided does not include the location",
+          "O": "Canada",
+          "M4-content": "Canada"
+        },
+        "idx": {
+          "M2": 516,
+          "M4-source-type": 527,
+          "O": 515,
+          "M4-content": 515
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What substitution does Nate suggest for butter in dairy-free baking?",
+        "gold": "dairy-free margarine or coconut oil",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Touched.",
+          "M4-source-type": "Nate suggests dairy-free margarine or",
+          "O": "Nate suggests dairy-free margarine or",
+          "M4-content": "dairy-free margarine or coconut oil"
+        },
+        "idx": {
+          "M2": 642,
+          "M4-source-type": 641,
+          "O": 641,
+          "M4-content": 393
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 0,
+        "q": "What is Melanie's hand-painted bowl a reminder of?",
+        "gold": "art and self-expression",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "He found her appearance and eyes amazing.",
+          "M4-source-type": "Art and self-expression.",
+          "O": "Art and self-expression.",
+          "M4-content": "Art and self-expression."
+        },
+        "idx": {
+          "M2": 423,
+          "M4-source-type": 422,
+          "O": 422,
+          "M4-content": 62
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What did Nate make and share with his vegan diet group?",
+        "gold": "vegan ice cream",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Making his first mobile game.",
+          "M4-source-type": "Vegan ice cream recipes.",
+          "O": "Vegan ice cream.",
+          "M4-content": "Vegan ice cream."
+        },
+        "idx": {
+          "M2": 645,
+          "M4-source-type": 635,
+          "O": 644,
+          "M4-content": 311
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which month was John in Italy?",
+        "gold": "December, 2023",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "August 2023",
+          "M4-source-type": "The information provided does not include any details",
+          "O": "The information provided does not include any details",
+          "M4-content": "The memory does not provide a specific month"
+        },
+        "idx": {
+          "M2": 687,
+          "M4-source-type": 686,
+          "O": 686,
+          "M4-content": 605
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What kind of deal did John get in December?",
+        "gold": "Deal with a renowned outdoor gear company",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Different fantasy novels, characters, themes,",
+          "M4-source-type": "Based on the available memory, there is",
+          "O": "The information provided does not specify when the",
+          "M4-content": "The information provided does not specify when the"
+        },
+        "idx": {
+          "M2": 690,
+          "M4-source-type": 686,
+          "O": 689,
+          "M4-content": 689
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "When did John start boot camp with his family?",
+        "gold": "April.2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "October 24, 20",
+          "M4-source-type": "The information provided does not include when John",
+          "O": "The information provided does not include when John",
+          "M4-content": "October 24, 20"
+        },
+        "idx": {
+          "M2": 667,
+          "M4-source-type": 684,
+          "O": 666,
+          "M4-content": 667
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 1,
+        "q": "When did Gina design a limited collection of hoodies?",
+        "gold": "June 2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information provided does not contain a specific",
+          "M4-source-type": "The information about Gina designing a limited collection",
+          "O": "The information provided does not include any details",
+          "M4-content": "Last week."
+        },
+        "idx": {
+          "M2": 370,
+          "M4-source-type": 372,
+          "O": 369,
+          "M4-content": 298
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "What does Calvin believe makes an artist create something extraordinary?",
+        "gold": "Paying attention to small details",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Proud",
+          "M4-source-type": "Calvin believes paying attention to small details",
+          "O": "Calvin believes paying attention to small details",
+          "M4-content": "Paying attention to small details."
+        },
+        "idx": {
+          "M2": 572,
+          "M4-source-type": 571,
+          "O": 571,
+          "M4-content": 445
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "Does Deborah live close to the beach or the mountains?",
+        "gold": "beach",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "No.",
+          "M4-source-type": "Not mentioned in the memory.",
+          "O": "Not mentioned in the memory.",
+          "M4-content": "No."
+        },
+        "idx": {
+          "M2": 685,
+          "M4-source-type": 684,
+          "O": 684,
+          "M4-content": 685
+        },
+        "selector_raw": "None",
+        "selector_fallback": true
+      },
+      {
+        "sample": 7,
+        "q": "What type of classes did Jolene and her partner check out during their trip to Rio de Janeiro on 30 August, 2023?",
+        "gold": "Yoga classes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "They look graceful.",
+          "M4-source-type": "Yoga classes.",
+          "O": "Yoga classes.",
+          "M4-content": "Yoga classes."
+        },
+        "idx": {
+          "M2": 688,
+          "M4-source-type": 687,
+          "O": 687,
+          "M4-content": 498
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 1,
+        "q": "Where is Gina's fashion internship?",
+        "gold": "fashion department of an international company",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory does not provide the specific location",
+          "M4-source-type": "At an international company's fashion department.",
+          "O": "At an international company's fashion department.",
+          "M4-content": "At an international company's fashion department."
+        },
+        "idx": {
+          "M2": 213,
+          "M4-source-type": 372,
+          "O": 372,
+          "M4-content": 372
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 1,
+        "q": "What is the general sentiment about the upcoming grand opening?",
+        "gold": "excitement",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Checking out new hiking trails.",
+          "M4-source-type": "The sentiment is positive based on Gina's",
+          "O": "The sentiment is positive based on Gina's",
+          "M4-content": "Positive"
+        },
+        "idx": {
+          "M2": 376,
+          "M4-source-type": 375,
+          "O": 375,
+          "M4-content": 286
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 0,
+        "q": "How did Melanie feel while watching the meteor shower?",
+        "gold": "in awe of the universe",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not match the question",
+          "M4-source-type": "In awe of the universe.",
+          "O": "In awe of the universe.",
+          "M4-content": "Melanie felt amazed and connected to the"
+        },
+        "idx": {
+          "M2": 426,
+          "M4-source-type": 425,
+          "O": 425,
+          "M4-content": 204
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What is John's favorite book series?",
+        "gold": "Harry Potter",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not accurately reflect John",
+          "M4-source-type": "The memory provided does not include information about",
+          "O": "The memory provided does not include information about",
+          "M4-content": "The memory provided does not accurately reflect John"
+        },
+        "idx": {
+          "M2": 693,
+          "M4-source-type": 692,
+          "O": 692,
+          "M4-content": 693
+        },
+        "selector_raw": "None",
+        "selector_fallback": true
+      },
+      {
+        "sample": 2,
+        "q": "What activity did Maria take up with her friends from church in August 2023?",
+        "gold": "community work",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Zelda BOTW for Switch, Animal",
+          "M4-source-type": "The memory store does not contain information about",
+          "O": "The memory provided does not include specific details",
+          "M4-content": "Maria had a picnic with her friends from"
+        },
+        "idx": {
+          "M2": 670,
+          "M4-source-type": 666,
+          "O": 669,
+          "M4-content": 498
+        },
+        "selector_raw": "6",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What kind of meal did John and his family make together in the photo shared by John?",
+        "gold": "pizza",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not match the question",
+          "M4-source-type": "The information provided does not include details about",
+          "O": "Pizzas.",
+          "M4-content": "Pizzas."
+        },
+        "idx": {
+          "M2": 673,
+          "M4-source-type": 702,
+          "O": 672,
+          "M4-content": 672
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "What gift did Evan receive from a close friend?",
+        "gold": "1968 Kustom K-200A vintage guitar",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Bach and Mozart.",
+          "M4-source-type": "Evan gifted a 196",
+          "O": "Evan gifted a 196",
+          "M4-content": "A 1968 Kustom"
+        },
+        "idx": {
+          "M2": 519,
+          "M4-source-type": 518,
+          "O": 518,
+          "M4-content": 299
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What emotions did John feel during the small party with the veterans?",
+        "gold": "heartwarming",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The given memory does not accurately reflect emotions",
+          "M4-source-type": "The memory store does not contain information about",
+          "O": "The memory store does not contain information about",
+          "M4-content": "Heartwarming, happy, satisfied."
+        },
+        "idx": {
+          "M2": 676,
+          "M4-source-type": 675,
+          "O": 675,
+          "M4-content": 320
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which country was Tim visiting in the second week of November?",
+        "gold": "UK",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information provided does not match the question",
+          "M4-source-type": "UK",
+          "O": "UK",
+          "M4-content": "The memory provided does not contain information about"
+        },
+        "idx": {
+          "M2": 696,
+          "M4-source-type": 695,
+          "O": 695,
+          "M4-content": 321
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Based on the conversation, did Calvin and Dave have a meeting in Boston between August and November 2023? Answer in yes or no.",
+        "gold": "No",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "No",
+          "M4-source-type": "No.",
+          "O": "No",
+          "M4-content": "No"
+        },
+        "idx": {
+          "M2": 575,
+          "M4-source-type": 586,
+          "O": 574,
+          "M4-content": 563
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "Which pet did Jolene adopt more recently - Susie or Seraphim?",
+        "gold": "Seraphim",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Seraphim, on November 7",
+          "M4-source-type": "Seraphim",
+          "O": "Seraphim",
+          "M4-content": "Seraphim, on November 7"
+        },
+        "idx": {
+          "M2": 691,
+          "M4-source-type": 690,
+          "O": 690,
+          "M4-content": 691
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "What game is John hooked on playing on 5 November, 2022?",
+        "gold": "FIFA 23",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Python and C++ (likely referring to",
+          "M4-source-type": "FIFA 23",
+          "O": "FIFA 23",
+          "M4-content": "FIFA 23"
+        },
+        "idx": {
+          "M2": 699,
+          "M4-source-type": 698,
+          "O": 698,
+          "M4-content": 658
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 0,
+        "q": "What does Caroline's necklace symbolize?",
+        "gold": "love, faith, and strength",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "old car",
+          "M4-source-type": "Love, faith, and strength.",
+          "O": "Love, faith, and strength.",
+          "M4-content": "Love, faith, and strength."
+        },
+        "idx": {
+          "M2": 429,
+          "M4-source-type": 419,
+          "O": 428,
+          "M4-content": 419
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "How often does Audrey meet up with other dog owners for tips and playdates?",
+        "gold": "Once a week",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The memory does not provide information on how",
+          "O": "The information provided does not mention Audrey or",
+          "M4-content": "Once a week."
+        },
+        "idx": {
+          "M2": 685,
+          "M4-source-type": 687,
+          "O": 684,
+          "M4-content": 642
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What game did Jolene suggest as an awesome open-world game for the Nintendo Switch?",
+        "gold": "Zelda BOTW",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not contain the correct",
+          "M4-source-type": "Zelda BOTW",
+          "O": "Zelda BOTW",
+          "M4-content": "Zelda BOTW"
+        },
+        "idx": {
+          "M2": 694,
+          "M4-source-type": 693,
+          "O": 693,
+          "M4-content": 408
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "When did Nate win a lot of money in a video game tournament?",
+        "gold": "September 2022",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "November 2023",
+          "M4-source-type": "Nate won a lot of money in",
+          "O": "The information provided does not include when Nate",
+          "M4-content": "Last week."
+        },
+        "idx": {
+          "M2": 648,
+          "M4-source-type": 656,
+          "O": 647,
+          "M4-content": 419
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What yoga activity has Maria been trying to improve her strength and endurance?",
+        "gold": "kundalini yoga",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Cooking class (from incorrect memory).",
+          "M4-source-type": "Kundalini yoga",
+          "O": "Kundalini yoga",
+          "M4-content": "Kundalini yoga"
+        },
+        "idx": {
+          "M2": 679,
+          "M4-source-type": 678,
+          "O": 678,
+          "M4-content": 387
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "What is something that Andrew really misses while working in the city?",
+        "gold": "being in nature",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Transgender woman",
+          "M4-source-type": "fresh air from hiking",
+          "O": "The given memory does not provide information about",
+          "M4-content": "The memory provided does not include information about"
+        },
+        "idx": {
+          "M2": 688,
+          "M4-source-type": 678,
+          "O": 687,
+          "M4-content": 647
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What idea did Jolene have to help underprivileged kids learn about STEM subjects on 9 February, 2023?",
+        "gold": "A volunteer program where engineers teach STEM to underprivileged kids",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not contain a valid",
+          "M4-source-type": "Jolene had an idea for a",
+          "O": "Jolene had an idea for a",
+          "M4-content": "A volunteer program where engineers teach STEM to"
+        },
+        "idx": {
+          "M2": 697,
+          "M4-source-type": 696,
+          "O": 696,
+          "M4-content": 115
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "What is something that Audrey often dresses up her dogs with?",
+        "gold": "Hats",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "The given memory does not provide information about",
+          "O": "Party hats.",
+          "M4-content": "Party hats."
+        },
+        "idx": {
+          "M2": 691,
+          "M4-source-type": 687,
+          "O": 690,
+          "M4-content": 690
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "How long have Jolene and her partner been together?",
+        "gold": "for three years",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The answer given is not clear or relevant",
+          "M4-source-type": "The information provided does not include details about",
+          "O": "Three years.",
+          "M4-content": "Three years."
+        },
+        "idx": {
+          "M2": 700,
+          "M4-source-type": 714,
+          "O": 699,
+          "M4-content": 699
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "What activity did Evan start one year ago?",
+        "gold": "lifting weights",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Chicken Pot Pie",
+          "M4-source-type": "Walking regularly.",
+          "O": "Lifting weights.",
+          "M4-content": "Evan started lifting weights one year ago"
+        },
+        "idx": {
+          "M2": 522,
+          "M4-source-type": 524,
+          "O": 521,
+          "M4-content": 224
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "How did Evan start his transformation journey two years ago?",
+        "gold": "Changed his diet and started walking regularly",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Writing lyrics and notes.",
+          "M4-source-type": "Changed diet and started walking regularly.",
+          "O": "Changed diet and started walking regularly.",
+          "M4-content": "Writing lyrics and notes."
+        },
+        "idx": {
+          "M2": 525,
+          "M4-source-type": 524,
+          "O": 524,
+          "M4-content": 525
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Which band was Dave's favorite at the music festival in April 2023?",
+        "gold": "Aerosmith",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Car mods",
+          "M4-source-type": "Aerosmith",
+          "O": "Aerosmith",
+          "M4-content": "Aerosmith"
+        },
+        "idx": {
+          "M2": 578,
+          "M4-source-type": 577,
+          "O": 577,
+          "M4-content": 577
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "How did John relax in his free time on 9 July, 2022?",
+        "gold": "Reading",
+        "ok": {
+          "M2": 1,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Reading a heartwarming book.",
+          "M4-source-type": "Based on the available information, it's",
+          "O": "Reading sci-fi or fantasy books.",
+          "M4-content": "Reading a heartwarming book."
+        },
+        "idx": {
+          "M2": 702,
+          "M4-source-type": 707,
+          "O": 701,
+          "M4-content": 702
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Which city is featured in the photograph Dave showed Calvin?",
+        "gold": "Boston",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Freedom",
+          "M4-source-type": "The information provided does not include details about",
+          "O": "The information provided does not include details about",
+          "M4-content": "Tokyo"
+        },
+        "idx": {
+          "M2": 581,
+          "M4-source-type": 580,
+          "O": 580,
+          "M4-content": 411
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What was one of the biggest challenges John faced in his journey to becoming assistant manager?",
+        "gold": "self-doubt",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Robotics project",
+          "M4-source-type": "Self-doubt",
+          "O": "Self-doubt",
+          "M4-content": "Robotics project"
+        },
+        "idx": {
+          "M2": 682,
+          "M4-source-type": 681,
+          "O": 681,
+          "M4-content": 682
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What is the name of John's one-year-old child?",
+        "gold": "Kyle",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory store indicates that the answer provided",
+          "M4-source-type": "Kyle",
+          "O": "Kyle",
+          "M4-content": "Kyle"
+        },
+        "idx": {
+          "M2": 685,
+          "M4-source-type": 684,
+          "O": 684,
+          "M4-content": 145
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "What did John organize with his friends on May 8, 2022?",
+        "gold": "A tournament for CS:GO",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Watch tutorials and keep up with developer forums",
+          "M4-source-type": "The information provided does not include details about",
+          "O": "The information provided does not include any details",
+          "M4-content": "Watch tutorials and keep up with developer forums"
+        },
+        "idx": {
+          "M2": 705,
+          "M4-source-type": 707,
+          "O": 704,
+          "M4-content": 705
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What game did Jolene recommend for being calming and cute?",
+        "gold": "Animal Crossing: New Horizons",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Books, movies, dreams.",
+          "M4-source-type": "Animal Crossing: New Horizons",
+          "O": "Animal Crossing: New Horizons",
+          "M4-content": "Animal Crossing: New Horizons"
+        },
+        "idx": {
+          "M2": 703,
+          "M4-source-type": 702,
+          "O": 702,
+          "M4-content": 408
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What did Jolene ask Deb to help with on 13 March, 2023?",
+        "gold": "time management",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Visualizing goals and success.",
+          "M4-source-type": "The memory provided does not contain information about",
+          "O": "Jolene asked for help with managing",
+          "M4-content": "Visualizing goals and success."
+        },
+        "idx": {
+          "M2": 706,
+          "M4-source-type": 687,
+          "O": 705,
+          "M4-content": 706
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "What did John use to play when he was younger to let off steam?",
+        "gold": "drums",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Coconut milk ice cream. (Note",
+          "M4-source-type": "Drums.",
+          "O": "Drums.",
+          "M4-content": "Playing drums."
+        },
+        "idx": {
+          "M2": 708,
+          "M4-source-type": 707,
+          "O": 707,
+          "M4-content": 533
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What did Maria participate in last weekend before April 10, 2023?",
+        "gold": "a 5K charity run",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Finding a pet-friendly spot in the city",
+          "M4-source-type": "The information provided does not include details about",
+          "O": "Maria participated in a 5K charity",
+          "M4-content": "Maria participated in a 5K charity"
+        },
+        "idx": {
+          "M2": 688,
+          "M4-source-type": 666,
+          "O": 687,
+          "M4-content": 687
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "Has Deborah tried surfing?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The homeless shelter, the dog shelter.",
+          "M4-source-type": "Yes, Deborah has tried surfing.",
+          "O": "The memory does not contain information about Deborah",
+          "M4-content": "Yes, Deborah has tried surfing."
+        },
+        "idx": {
+          "M2": 709,
+          "M4-source-type": 681,
+          "O": 708,
+          "M4-content": 681
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Where did Calvin attend a music festival in April 2023?",
+        "gold": "Tokyo",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain information about",
+          "M4-source-type": "Tokyo",
+          "O": "Tokyo",
+          "M4-content": "Tokyo"
+        },
+        "idx": {
+          "M2": 584,
+          "M4-source-type": 583,
+          "O": 583,
+          "M4-content": 583
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What did John's team win at the end of the season?",
+        "gold": "a trophy",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Little Women",
+          "M4-source-type": "The information provided does not include any details",
+          "O": "A trophy.",
+          "M4-content": "A trophy."
+        },
+        "idx": {
+          "M2": 699,
+          "M4-source-type": 728,
+          "O": 698,
+          "M4-content": 698
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What genre is the novel that Tim is writing?",
+        "gold": "Fantasy",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information provided is unclear and likely contains",
+          "M4-source-type": "Fantasy",
+          "O": "Fantasy",
+          "M4-content": "Fantasy"
+        },
+        "idx": {
+          "M2": 702,
+          "M4-source-type": 701,
+          "O": 701,
+          "M4-content": 323
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "What hobby did Calvin take up recently?",
+        "gold": "Photography",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Calvin didn't provide a specific hobby",
+          "M4-source-type": "The question is based on a misunderstanding;",
+          "O": "The question is based on a misunderstanding;",
+          "M4-content": "Calvin didn't provide a specific hobby"
+        },
+        "idx": {
+          "M2": 587,
+          "M4-source-type": 586,
+          "O": 586,
+          "M4-content": 587
+        },
+        "selector_raw": "None",
+        "selector_fallback": true
+      },
+      {
+        "sample": 6,
+        "q": "What inspired James to create his game?",
+        "gold": "Witcher 3",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Keep trying new things until something sparks excitement",
+          "M4-source-type": "The given memory does not provide information about",
+          "O": "Inspired by Witcher 3.",
+          "M4-content": "Inspired by Witcher 3."
+        },
+        "idx": {
+          "M2": 711,
+          "M4-source-type": 695,
+          "O": 710,
+          "M4-content": 710
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Where was Dave in the last two weeks of August 2023?",
+        "gold": "San Francisco",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "August 15, 20",
+          "M4-source-type": "San Francisco",
+          "O": "San Francisco",
+          "M4-content": "August 15, 20"
+        },
+        "idx": {
+          "M2": 590,
+          "M4-source-type": 589,
+          "O": 589,
+          "M4-content": 590
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What is Nate's favorite genre of movies?",
+        "gold": "Fantasy and sci-fi",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Jasper.",
+          "M4-source-type": "Fantasy and sci-fi.",
+          "O": "Fantasy and sci-fi.",
+          "M4-content": "Action and sci-fi movies."
+        },
+        "idx": {
+          "M2": 651,
+          "M4-source-type": 650,
+          "O": 650,
+          "M4-content": 12
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which city was John in before traveling to Chicago?",
+        "gold": "Seattle",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information provided does not specify which city",
+          "M4-source-type": "The information provided does not specify the city",
+          "O": "The information provided does not include details about",
+          "M4-content": "The information provided does not specify the city"
+        },
+        "idx": {
+          "M2": 705,
+          "M4-source-type": 725,
+          "O": 704,
+          "M4-content": 725
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "Did Audrey and Andrew grow up with a pet dog?",
+        "gold": "Yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "No, based on the provided information,",
+          "M4-source-type": "The information provided does not indicate whether Audrey",
+          "O": "There is no information in the provided memory",
+          "M4-content": "The information provided does not include details about"
+        },
+        "idx": {
+          "M2": 694,
+          "M4-source-type": 675,
+          "O": 693,
+          "M4-content": 134
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What does Jolene enjoy doing with her partner after a long day?",
+        "gold": "Playing video games",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Completion of a university degree.",
+          "M4-source-type": "The memory provided does not include information about",
+          "O": "The information provided does not include details about",
+          "M4-content": "Playing video games together."
+        },
+        "idx": {
+          "M2": 712,
+          "M4-source-type": 714,
+          "O": 711,
+          "M4-content": 251
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 1,
+        "q": "Why did Jon shut down his bank account?",
+        "gold": "for his business",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Robotics project.",
+          "M4-source-type": "The memory does not provide a reason for",
+          "O": "The memory does not provide a reason for",
+          "M4-content": "To support his business."
+        },
+        "idx": {
+          "M2": 379,
+          "M4-source-type": 378,
+          "O": 378,
+          "M4-content": 136
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 0,
+        "q": "What did Caroline research?",
+        "gold": "Adoption agencies",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Work.",
+          "M4-source-type": "Adoption agencies.",
+          "O": "Adoption agencies.",
+          "M4-content": "Adoption agencies."
+        },
+        "idx": {
+          "M2": 432,
+          "M4-source-type": 431,
+          "O": 431,
+          "M4-content": 431
+        },
+        "selector_raw": "8",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What did Deborah buy to enhance her yoga practice besides the props?",
+        "gold": "candle",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Based on the memory provided, it seems",
+          "M4-source-type": "Candles.",
+          "O": "Candles.",
+          "M4-content": "Candles."
+        },
+        "idx": {
+          "M2": 715,
+          "M4-source-type": 714,
+          "O": 714,
+          "M4-content": 714
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "Did Jolene teach herself how to play the console?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Rockies, Jasper.",
+          "M4-source-type": "No, the memory does not contain information",
+          "O": "No, this information is not in the",
+          "M4-content": "Memory not available for confirmation."
+        },
+        "idx": {
+          "M2": 718,
+          "M4-source-type": 696,
+          "O": 717,
+          "M4-content": 536
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "Why did Evan apologize to his partner?",
+        "gold": "for a drunken night",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "He got stuck on a plot twist.",
+          "M4-source-type": "For a drunken night that was embarrassing.",
+          "O": "For a drunken night that was embarrassing.",
+          "M4-content": "For a drunken night that was embarrassing."
+        },
+        "idx": {
+          "M2": 528,
+          "M4-source-type": 527,
+          "O": 527,
+          "M4-content": 527
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "How did John describe his kids' reaction at the military memorial?",
+        "gold": "awestruck and humbled",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Peaceful and awesome.",
+          "M4-source-type": "Awestruck and humbled.",
+          "O": "Awestruck and humbled.",
+          "M4-content": "Peaceful and awesome."
+        },
+        "idx": {
+          "M2": 691,
+          "M4-source-type": 690,
+          "O": 690,
+          "M4-content": 691
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What is the type of game \"Xenoblade Chronicles\" that Nate is playing?",
+        "gold": "fantasy RPG",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The question seems to be misinterpreted in",
+          "M4-source-type": "RPG (Role-Playing Game)",
+          "O": "RPG (Role-Playing Game)",
+          "M4-content": "RPG (Role-Playing Game)"
+        },
+        "idx": {
+          "M2": 654,
+          "M4-source-type": 653,
+          "O": 653,
+          "M4-content": 653
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "What design is featured on Calvin's guitar?",
+        "gold": "octopus",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory indicates that Calvin believes the design",
+          "M4-source-type": "An octopus design.",
+          "O": "An octopus design.",
+          "M4-content": "An octopus design."
+        },
+        "idx": {
+          "M2": 593,
+          "M4-source-type": 592,
+          "O": 592,
+          "M4-content": 592
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "According to John, who is his favorite character from Lord of the Rings?",
+        "gold": "Aragorn",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Based on the memory provided, it seems",
+          "M4-source-type": "Aragorn",
+          "O": "Aragorn",
+          "M4-content": "Aragorn"
+        },
+        "idx": {
+          "M2": 708,
+          "M4-source-type": 707,
+          "O": 707,
+          "M4-content": 627
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "How many weeks passed between Maria adopting Coco and Shadow?",
+        "gold": "two weeks",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The week before 13 August",
+          "M4-source-type": "Two weeks",
+          "O": "Two weeks",
+          "M4-content": "The week before 13 August"
+        },
+        "idx": {
+          "M2": 694,
+          "M4-source-type": 693,
+          "O": 693,
+          "M4-content": 694
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What was Tim's huge writing issue last week,as mentioned on November 6, 2023?",
+        "gold": "He got stuck on a plot twist",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Trying new classes.",
+          "M4-source-type": "Tim got stuck on a plot twist.",
+          "O": "Tim got stuck on a plot twist.",
+          "M4-content": "Getting stuck on a plot twist."
+        },
+        "idx": {
+          "M2": 711,
+          "M4-source-type": 710,
+          "O": 710,
+          "M4-content": 359
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What test has John taken multiple times?",
+        "gold": "The military aptitude test",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Kickboxing, Taekwondo",
+          "M4-source-type": "Military aptitude test",
+          "O": "Military aptitude test",
+          "M4-content": "Kickboxing, Taekwondo"
+        },
+        "idx": {
+          "M2": 697,
+          "M4-source-type": 696,
+          "O": 696,
+          "M4-content": 697
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 1,
+        "q": "What is Jon offering to the dancers at his dance studio?",
+        "gold": "One-on-one mentoring and training",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Movie script.",
+          "M4-source-type": "One-on-one mentoring and training.",
+          "O": "One-on-one mentoring and training.",
+          "M4-content": "One-on-one mentoring and training."
+        },
+        "idx": {
+          "M2": 382,
+          "M4-source-type": 381,
+          "O": 381,
+          "M4-content": 237
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which movie does Tim mention they enjoy watching during Thanksgiving?",
+        "gold": "\"Home Alone\"",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not contain any information",
+          "M4-source-type": "The information provided does not include any details",
+          "O": "The Santa Clause",
+          "M4-content": "Home Alone"
+        },
+        "idx": {
+          "M2": 714,
+          "M4-source-type": 680,
+          "O": 713,
+          "M4-content": 171
+        },
+        "selector_raw": "6",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which book was John reading during his recovery from an ankle injury?",
+        "gold": "The Alchemist",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Two.",
+          "M4-source-type": "Based on the given memory, there is",
+          "O": "Based on the given memory, there is",
+          "M4-content": "The information provided does not include details about"
+        },
+        "idx": {
+          "M2": 717,
+          "M4-source-type": 716,
+          "O": 716,
+          "M4-content": 407
+        },
+        "selector_raw": "6",
+        "selector_fallback": false
+      },
+      {
+        "sample": 1,
+        "q": "When did Gina launch an ad campaign for her store?",
+        "gold": "29 January, 2023",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Three weeks ago.",
+          "M4-source-type": "The information provided does not include when Gina",
+          "O": "The information provided does not include the date",
+          "M4-content": "Three weeks ago."
+        },
+        "idx": {
+          "M2": 385,
+          "M4-source-type": 372,
+          "O": 384,
+          "M4-content": 385
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What area was hit by a flood?",
+        "gold": "West County",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Based on the memory provided, the answer",
+          "M4-source-type": "The memory store does not contain information about",
+          "O": "The memory store does not contain information about",
+          "M4-content": "John's old area."
+        },
+        "idx": {
+          "M2": 700,
+          "M4-source-type": 699,
+          "O": 699,
+          "M4-content": 479
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "Who does James support in football matches?",
+        "gold": "Liverpool",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The information provided does not indicate who James",
+          "M4-source-type": "James supports Liverpool.",
+          "O": "James supports Liverpool.",
+          "M4-content": "James supports Liverpool."
+        },
+        "idx": {
+          "M2": 714,
+          "M4-source-type": 713,
+          "O": 713,
+          "M4-content": 713
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What is the painting of Aragorn a reminder for John to be in everything he does?",
+        "gold": "be a leader",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Characters, spells, magical creatures.",
+          "M4-source-type": "To be brave and selfless.",
+          "O": "To be brave and selfless.",
+          "M4-content": "To stay true and be a leader."
+        },
+        "idx": {
+          "M2": 720,
+          "M4-source-type": 719,
+          "O": 719,
+          "M4-content": 631
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Does Dave's shop employ a lot of people?",
+        "gold": "Yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "No.",
+          "M4-source-type": "Not mentioned in the memory.",
+          "O": "Not from the given information.",
+          "M4-content": "Not mentioned in the memory."
+        },
+        "idx": {
+          "M2": 596,
+          "M4-source-type": 589,
+          "O": 595,
+          "M4-content": 332
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Which outdoor gear company likely signed up John for an endorsement deal?",
+        "gold": "Under Armour",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Minnesota",
+          "M4-source-type": "The memory store does not provide enough information",
+          "O": "The information provided does not specify which outdoor",
+          "M4-content": "The memory store does not provide enough information"
+        },
+        "idx": {
+          "M2": 723,
+          "M4-source-type": 689,
+          "O": 722,
+          "M4-content": 689
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "In what activity did Maria and her church friends participate in July 2023?",
+        "gold": "hiking",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Little Women",
+          "M4-source-type": "The memory store does not contain information about",
+          "O": "Based on the provided memory, there is",
+          "M4-content": "Community work"
+        },
+        "idx": {
+          "M2": 703,
+          "M4-source-type": 666,
+          "O": 702,
+          "M4-content": 570
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 8,
+        "q": "What fun activity did Evan mention doing in July 2023?",
+        "gold": "skiing",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Finding Freedom",
+          "M4-source-type": "The memory does not contain information about Evan",
+          "O": "The memory does not contain information about Evan",
+          "M4-content": "Finding Freedom"
+        },
+        "idx": {
+          "M2": 531,
+          "M4-source-type": 530,
+          "O": 530,
+          "M4-content": 531
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "What does Dave say is important for making his custom cars unique?",
+        "gold": "attention to small details",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not contain the actual",
+          "M4-source-type": "The information provided does not include anything about",
+          "O": "The information provided does not include what Dave",
+          "M4-content": "The memory provided does not include Dave's"
+        },
+        "idx": {
+          "M2": 599,
+          "M4-source-type": 592,
+          "O": 598,
+          "M4-content": 224
+        },
+        "selector_raw": "5",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Can Dave work with engines?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "No, based on the given information,",
+          "M4-source-type": "Not from the given memory.",
+          "O": "Not from the given memory.",
+          "M4-content": "No, based on the given information,"
+        },
+        "idx": {
+          "M2": 602,
+          "M4-source-type": 601,
+          "O": 601,
+          "M4-content": 602
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "How many video game tournaments has Nate won by July 10, 2022?",
+        "gold": "Four",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The information is not clear from the memory",
+          "M4-source-type": "Four",
+          "O": "Four",
+          "M4-content": "Nate has won 2 video game"
+        },
+        "idx": {
+          "M2": 657,
+          "M4-source-type": 656,
+          "O": 656,
+          "M4-content": 185
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "What type of car did Dave work on during the workshop?",
+        "gold": "classic muscle car",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Snakes.",
+          "M4-source-type": "The memory does not provide specific details about",
+          "O": "Classic muscle car",
+          "M4-content": "The memory does not provide specific details about"
+        },
+        "idx": {
+          "M2": 605,
+          "M4-source-type": 589,
+          "O": 604,
+          "M4-content": 221
+        },
+        "selector_raw": "7",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What is Nate's favorite dish from the cooking show he hosted?",
+        "gold": "Coconut milk ice cream",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The memory provided does not contain the correct",
+          "M4-source-type": "The information provided does not include Nate's",
+          "O": "The information provided does not include details about",
+          "M4-content": "The memory provided does not include information about"
+        },
+        "idx": {
+          "M2": 660,
+          "M4-source-type": 635,
+          "O": 659,
+          "M4-content": 402
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "Have Deborah and Jolene been to Rio de Janeiro?",
+        "gold": "yes",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "No, based on the given information.",
+          "M4-source-type": "No, the memory indicates Jolene",
+          "O": "Not mentioned in the memory.",
+          "M4-content": "Not confirmed for Jolene, Deborah"
+        },
+        "idx": {
+          "M2": 721,
+          "M4-source-type": 687,
+          "O": 720,
+          "M4-content": 515
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 6,
+        "q": "What did James prepare for the first time in the cooking class?",
+        "gold": "Omelette",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Based on the memory provided, the answer",
+          "M4-source-type": "Omelette and meringue.",
+          "O": "Omelette and meringue.",
+          "M4-content": "A great omelette."
+        },
+        "idx": {
+          "M2": 717,
+          "M4-source-type": 716,
+          "O": 716,
+          "M4-content": 510
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "Where was John between August 11 and August 15 2023?",
+        "gold": "Chicago",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Seeking solitude.",
+          "M4-source-type": "Chicago",
+          "O": "Chicago",
+          "M4-content": "Seeking solitude."
+        },
+        "idx": {
+          "M2": 726,
+          "M4-source-type": 725,
+          "O": 725,
+          "M4-content": 726
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 7,
+        "q": "What type of music does Deborah find helpful during her yoga practice?",
+        "gold": "instrumental tracks with mellow melodies and rhythms",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Movie script.",
+          "M4-source-type": "Instrumental tracks with mellow melodies and",
+          "O": "Instrumental tracks with mellow melodies and",
+          "M4-content": "Instrumental tracks with mellow melodies and"
+        },
+        "idx": {
+          "M2": 724,
+          "M4-source-type": 723,
+          "O": 723,
+          "M4-content": 723
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 4,
+        "q": "What city did Tim suggest to John for the team trip next month?",
+        "gold": "Edinburgh, Scotland",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "The memory provided does not contain the correct",
+          "M4-source-type": "Edinburgh, Scotland",
+          "O": "Edinburgh, Scotland",
+          "M4-content": "Edinburgh, Scotland"
+        },
+        "idx": {
+          "M2": 729,
+          "M4-source-type": 728,
+          "O": 728,
+          "M4-content": 728
+        },
+        "selector_raw": "3",
+        "selector_fallback": false
+      },
+      {
+        "sample": 9,
+        "q": "Which song from the childhood of Calvin brings back memories of a road trip with his dad?",
+        "gold": "\"California Love\"",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Helping others",
+          "M4-source-type": "California Love by Tupac and Dr.",
+          "O": "California Love by Tupac and Dr.",
+          "M4-content": "The song from Calvin's childhood that brings"
+        },
+        "idx": {
+          "M2": 608,
+          "M4-source-type": 568,
+          "O": 607,
+          "M4-content": 339
+        },
+        "selector_raw": "4",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "What technique is Audrey using to discipline her dogs?",
+        "gold": "Positive reinforcement",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 1
+        },
+        "pred": {
+          "M2": "Twice.",
+          "M4-source-type": "Positive reinforcement.",
+          "O": "Positive reinforcement.",
+          "M4-content": "Positive reinforcement."
+        },
+        "idx": {
+          "M2": 697,
+          "M4-source-type": 696,
+          "O": 696,
+          "M4-content": 696
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 2,
+        "q": "What community service did Maria mention that she was involved in on 31 July, 2023?",
+        "gold": "volunteered at a homeless shelter",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Car maintenance shop",
+          "M4-source-type": "The memory store does not contain information about",
+          "O": "Volunteering at a homeless shelter.",
+          "M4-content": "Car maintenance shop"
+        },
+        "idx": {
+          "M2": 706,
+          "M4-source-type": 666,
+          "O": 705,
+          "M4-content": 706
+        },
+        "selector_raw": "1",
+        "selector_fallback": false
+      },
+      {
+        "sample": 0,
+        "q": "What are the new shoes that Melanie got used for?",
+        "gold": "Running",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "The answer provided in the memory does not",
+          "M4-source-type": "The memory does not provide information about Melanie",
+          "O": "The memory does not provide information about Melanie",
+          "M4-content": "Not specified in the memory."
+        },
+        "idx": {
+          "M2": 435,
+          "M4-source-type": 434,
+          "O": 434,
+          "M4-content": 125
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 5,
+        "q": "How does Andrew suggest helping the planet while also training the body?",
+        "gold": "by biking",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 0
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "Super good, rich and creamy.",
+          "M4-source-type": "Biking and using public transport.",
+          "O": "Biking and using public transport.",
+          "M4-content": "By engaging in an activity that benefits the"
+        },
+        "idx": {
+          "M2": 700,
+          "M4-source-type": 699,
+          "O": 699,
+          "M4-content": 489
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      },
+      {
+        "sample": 3,
+        "q": "What did Joanna take a picture of near Fort Wayne last summer?",
+        "gold": "Sunset",
+        "ok": {
+          "M2": 0,
+          "M4-source-type": 0,
+          "O": 0,
+          "M4-content": 1
+        },
+        "p1": {
+          "M2": 0,
+          "M4-source-type": 1,
+          "O": 1,
+          "M4-content": 0
+        },
+        "pred": {
+          "M2": "A gentle flow routine focused on breathing and",
+          "M4-source-type": "The information provided does not include a specific",
+          "O": "The information provided does not include a specific",
+          "M4-content": "A sunset and the surrounding nature."
+        },
+        "idx": {
+          "M2": 663,
+          "M4-source-type": 662,
+          "O": 662,
+          "M4-content": 602
+        },
+        "selector_raw": "2",
+        "selector_fallback": false
+      }
+    ]
+  }
+}

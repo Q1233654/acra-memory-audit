@@ -1,0 +1,29 @@
+{
+  "protocol": "ACRA_预注册_D1_v1.6_Amendment3.md",
+  "protocol_sha256": "22e46606314fbe08ddfe2d747dfac08e99c76b39cadb4f6e8fc843450aa5e1b5",
+  "code_sha256": {
+    "p2_l1.py": "68d42ead60ed30aeb7c9307c1cdcb91e6afa3365638096584324047c7bdeb39f"
+  },
+  "sealed_at_utc": "2026-12-12T05:56:15Z",
+  "prior_data_seen": "D1、E1/E2/E3、P0 反排、MC-10 配对、P1 分解计数、H9 pilot、H6 结果全部已知；本版为记账，不新增假设。",
+  "alpha": 0.05,
+  "delta": 0.05,
+  "n_boot": 10000,
+  "metric_version": "acc-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "top_k": 2,
+  "supersedes": "none（增量修订，不覆盖 v1.2 / v1.4 / v1.5）",
+  "new_hypotheses": [],
+  "verdicts": {
+    "D1-L1-H6": "CONFIRMED"
+  },
+  "prediction": {
+    "D1-L1-H6": {
+      "prereg": "EQUIVALENT",
+      "observed": "CONFIRMED"
+    }
+  },
+  "revisions": [
+    "命题 3 拆为 3a 污染占槽 / 3b 压缩不可答"
+  ]
+}

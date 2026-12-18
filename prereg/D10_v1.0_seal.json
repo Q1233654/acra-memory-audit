@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D10_v1.0.md",
+  "version": "D10_v1.0",
+  "sha256_prereg": "338676c6a39013323b038a44b62ea08a6d999ca15b972909ec8f0e9ffb264278",
+  "sha256_code": "178ce35c2c131e51361d5f7c5826b1bd0f118c287c56c65c7bf7fe87b7c11128",
+  "sealed_at": "2026-12-13T04:04:42Z",
+  "note": "M4 精度实验：MRR + 构造干扰；含生成臂"
+}

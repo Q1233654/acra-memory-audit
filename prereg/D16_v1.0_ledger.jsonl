@@ -1,0 +1,1 @@
+{"event": "seal", "protocol": "ACRA_预注册_D16_v1.0.md", "version": "D16_v1.0", "sha256_prereg": "07f6536ce4f2139f7e2ecf2a080fe16734f9a6c5a18c34a369097bdb4fe799f7", "sha256_code": "c163306d725f0953ac4be06904908d722dacccd00b8f5d69d2a99ecb57226ab5", "sealed_at": "2026-12-14T01:53:30Z", "note": "LoCoMo 通道审计：BM25 vs hybrid vs hybrid+LLM 重排；dev/test 按 sample 奇偶切分"}

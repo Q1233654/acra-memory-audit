@@ -1,0 +1,10 @@
+{
+  "protocol_id": "D43_analysis_v1.0.1",
+  "sealed_at_utc": "2026-12-14T13:14:05.303292+00:00",
+  "protocol_path": "prereg/protocols/ACRA_D43_分析修正_v1.0.1.md",
+  "protocol_sha256": "1d3e81d839513cb40785038ec21b688904e1f016572fc1d93b46b14fde568609",
+  "code_path": "code/analyze_d43_delta.py",
+  "code_sha256": "84c17523a2688f41861f1faff35eab88bb620a46dfce82a0033fc46031994907",
+  "data": "sealed D43 run out/e38_d37n_v11_1.5b.json",
+  "note": "Analysis-only correction; no new data; primary endpoint Delta(pi) per D43 v1.0."
+}

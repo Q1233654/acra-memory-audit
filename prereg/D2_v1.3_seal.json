@@ -1,0 +1,19 @@
+{
+  "protocol": "ACRA_预注册_D2_v1.3_Amendment3.md",
+  "protocol_sha256": "f2f4c697caf42acdfda23027537894770dab4a72eb288c06cefb38f14948cb30",
+  "code_sha256": {
+    "p8_b4.py": "b0679e828b7de87d3510829024af752c9858dc9774274869c37d8c9197324a42"
+  },
+  "data_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sealed_at_utc": "2026-12-13T01:59:22Z",
+  "prior_data_seen": "P8a/B5 已知（p=0.325，EM 口径 +3.5/+4.5pp）；本版只换检索器。",
+  "alpha": 0.05,
+  "n": 200,
+  "top_k": 2,
+  "metric_version": "containment（与 P8a 一致）",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "new_hypotheses": [
+    "D2-B4-H1"
+  ]
+}

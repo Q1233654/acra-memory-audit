@@ -1,0 +1,19 @@
+{
+  "protocol": "ACRA_预注册_D3_v1.0.md",
+  "protocol_sha256": "840b9048a8ccdb6e043a82da394f3614ace5b67aacdc67c601044739cc16a944",
+  "code_sha256": {
+    "p6_intent.py": "74829401c4cfa1c01f756c4c0d1ee8061d6d6737f095b680dc066a4693d315d4",
+    "p7_translate.py": "51a51d5945dfe930e6289ddeaa2dc5593ff224347b8df4c4de55181b12ae05ce"
+  },
+  "data_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sealed_at_utc": "2026-12-12T08:20:39Z",
+  "prior_data_seen": "LoCoMo 公开数据；未跑过 P6/P7 的任何版本。",
+  "alpha": 0.05,
+  "n": 200,
+  "metric_version": "p6-acc-v1 / p7-preserve-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "new_hypotheses": [
+    "D3-P6-H1",
+    "D3-P7-H1"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D17f_v1.0.md",
+  "version": "D17f_v1.0",
+  "sha256_prereg": "d7ea63a80a528a1a2e3c63406ebc78e999200ef3185e7d12c36ee91666d6eaa6",
+  "sha256_code": "430a9acfa672c0bce45a777ef3df2583c4de7f281a7c3669d8dd70dafe9a53ae",
+  "sealed_at": "2026-12-14T02:55:41Z",
+  "note": "合成冲突 + 10 条同词干扰；top-1；1.5B 与 7B 两跑"
+}

@@ -1,0 +1,10 @@
+{
+  "protocol_id": "D44_7B_D37N_D43_v1.0",
+  "sealed_at_utc": "2026-12-14T13:36:28.611030+00:00",
+  "protocol_path": "prereg/protocols/ACRA_预注册_D44_7B_D37N_D43_v1.0.md",
+  "protocol_sha256": "32f85e69d81dc81b381423dc99542ec6cd1d4b21b5ec73109d4e6bc20e678986",
+  "code_path": "code/p40_d37n_v11_7b.py",
+  "code_sha256": "9f3e914c2c55734647446bf65a92f07581935d18750c161cd9728afcfea6effe",
+  "data": "LongMemEval oracle knowledge-update; D37N v1.1 gold-turn set",
+  "model": "Qwen2.5-7B-Instruct nf4-4bit"
+}

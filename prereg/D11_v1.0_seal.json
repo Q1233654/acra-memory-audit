@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D11_v1.0.md",
+  "version": "D11_v1.0",
+  "sha256_prereg": "d6b0b7d00c93b5a5ff75a4d3fdcfaaec5092105d8dd516e8b36307bf29ae58f8",
+  "sha256_code": "c31de5319b30a1b851f1d56302122bce43b3e62412a4c0f6f386f1b032d9db22",
+  "sealed_at": "2026-12-13T04:12:59Z",
+  "note": "E16 中性对照 / E17 端到端 / E18 M5 归因 / E19 2x2；门禁串行"
+}

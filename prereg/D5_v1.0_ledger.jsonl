@@ -1,0 +1,1 @@
+{"event": "seal", "protocol": "ACRA_预注册_D5_v1.0.md", "version": "D5_v1.0", "sha256_prereg": "a688b6c588532e11a5fa81880bad0d3fa690b180bca0c69bc7ff3321f3ea8331", "sha256_code": "366e95373d76825d2b8fd2c82d40d9a11dffbdac1c76abc1ebd46bb00bf374d0", "sealed_at": "2026-12-13T02:39:29Z", "note": "seal 后协议与代码均不得修改；改动须新增 Amendment 并重新 seal"}

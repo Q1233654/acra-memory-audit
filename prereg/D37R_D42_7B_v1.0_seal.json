@@ -1,0 +1,11 @@
+{
+  "protocol_id": "D37R_D42_7B_v1.0",
+  "sealed_at_utc": "2026-12-14T11:12:37.314385+00:00",
+  "protocol_path": "prereg/protocols/ACRA_预注册_D37R_D42_7B_v1.0.md",
+  "protocol_sha256": "23b24bba38b7a5e25256ef1e617f8c344d18a46952abf9208d97057e51b56bdd",
+  "code_path": "code/p33_narrow_7b.py",
+  "code_sha256": "112d8cc973db66ce7024f549b7bd113a15ff0f0fad87d3a7a58b8abebe87e135",
+  "model": "Qwen2.5-7B-Instruct",
+  "quant": "nf4-4bit",
+  "scope": "replication of D37R/D42 at 7B; independent of 1.5B seal"
+}

@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "547f9e65d44ff388b8f8f2eaa543216c316189ee1d1c5744738c834c97d4b9ba",
+  "code_sha256": {
+    "prereg.py": "8845d080f0a412a806eeb97d77997b0dc4680d92ffead764e0e3f099c86eb9d1",
+    "llm_task.py": "c595aac64b5ad0a12fdabded16869351bdea7826e2cdd450abb605a8d6831b23",
+    "llm_mve.py": "d859cff35aad93dc9c85295a2e95b1b759d66a197061fcdf5d0919fe33129373"
+  },
+  "git_commit": "no-git",
+  "sealed_at_utc": "2026-12-10T02:04:07Z",
+  "seeds_sha256": "06d89d3155607da7118d68cfd65fab559746822f6c7fbc4c28cdf8b298cde9b6",
+  "n_confirm_seeds": 200,
+  "prior_data_seen": "P-a..P-e 全部 pilot 结果已知；详见协议 §2",
+  "alpha": 0.05,
+  "delta": 0.05,
+  "n_boot": 10000,
+  "metric_version": "acc-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "top_k": 2
+}

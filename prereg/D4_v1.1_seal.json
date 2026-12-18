@@ -1,0 +1,20 @@
+{
+  "protocol": "ACRA_预注册_D4_v1.1_Amendment1.md",
+  "protocol_sha256": "a95fb7a1ccc76f94beeeeb0fff46eaa5cb180ad114ff3a897044c086aaabe95f",
+  "code_sha256": {
+    "d4_len.py": "b4d34c81c4250e9d4d9e62731bb5cf7da3ca8f01f1cef905849f260cbc4968fc",
+    "d4_family.py": "c6b5b166dc8a49621a735640f6bbf3882bdbbb41803ee9f5a3da40f8e0c2f5c9"
+  },
+  "data_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sealed_at_utc": "2026-12-12T08:38:51Z",
+  "prior_data_seen": "D4 v1.0 的 A1 失败（排序键缺陷，L2_last=0.48）；A2/A3/A4 结果作废。本版只修实现，判据不变。",
+  "alpha": 0.05,
+  "n": 200,
+  "metric_version": "acc-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "new_hypotheses": [
+    "D4-A2-H1",
+    "D4-A3-H1",
+    "D4-A4-H1"
+  ]
+}

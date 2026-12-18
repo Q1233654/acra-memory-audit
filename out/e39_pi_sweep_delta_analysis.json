@@ -1,0 +1,53 @@
+{
+  "source": "out\\e38_d37n_v11_1.5b.json",
+  "protocol": "D43_pi_sweep_v1.0",
+  "note": "Corrected per protocol: fit Delta(pi)=acc_source(pi)-acc_M2, not acc(pi).",
+  "n": 56,
+  "base_M2": 0.5893,
+  "pi": {
+    "0.0": {
+      "acc": 0.0179,
+      "delta": -0.5714,
+      "n_rows": 56
+    },
+    "0.25": {
+      "acc": 0.2446,
+      "delta": -0.3447,
+      "n_rows": 560
+    },
+    "0.5": {
+      "acc": 0.4679,
+      "delta": -0.1214,
+      "n_rows": 560
+    },
+    "0.75": {
+      "acc": 0.6982,
+      "delta": 0.1089,
+      "n_rows": 560
+    },
+    "1.0": {
+      "acc": 0.9286,
+      "delta": 0.3393,
+      "n_rows": 56
+    }
+  },
+  "fit_delta": {
+    "slope": 0.91,
+    "intercept": -0.5729,
+    "pi_star": 0.6295,
+    "ci_slope": [
+      0.8271,
+      0.9807
+    ],
+    "ci_pi_star": [
+      0.5841,
+      0.6883
+    ]
+  },
+  "fit_acc_for_comparison": {
+    "slope": 0.91,
+    "intercept": 0.0164,
+    "pi_star": -0.0181
+  },
+  "verdict": "MONOTONE_PRIOR"
+}

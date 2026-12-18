@@ -1,0 +1,10 @@
+{
+  "protocol": "ACRA_预注册_D23_D30_v1.0.md",
+  "amendment": "ACRA_预注册_D23_D30_v1.1_Amendment1.md",
+  "version": "D23_D30_v1.1_Amendment1",
+  "sha256_prereg": "14798e5ec51c3de95ae6c03ceea4071ea30410211aabbfc534532c3721e3c75d",
+  "sha256_amendment": "c175b960468176f1c6645b7ff49aa2348712ba2eca5bdaa522db2086faa14fd1",
+  "sha256_code": "b73b73ec634c8405b1c0c743164e567275395aeb6d24a273a7bdc8f8944c9801",
+  "sealed_at": "2026-12-14T04:44:26Z",
+  "note": "仅修复 7B load_4bit 解包；实验定义不变。1.5B 归 v1.0，7B 归 Amendment 1。"
+}

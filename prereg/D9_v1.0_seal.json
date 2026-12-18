@@ -1,0 +1,11 @@
+{
+  "protocol": "ACRA_预注册_D9_v1.0.md",
+  "version": "D9_v1.0",
+  "sha256_prereg": "fd10f8b5a18d80576843cc6ac164cb707fd80bcf2f75bd9006ba76c955c75212",
+  "sha256_files": {
+    "acra\\judge.py": "44cd61c9cf8a409823e137208321e02482634339f3f271aef78ef9c2f7adede9",
+    "p13_judge.py": "f1d763c677db4f91533e66fa78ffae044ae65823035ce1db5532e588603fc0f2"
+  },
+  "sealed_at": "2026-12-13T03:38:06Z",
+  "note": "E14：判定器模块 + 回溯审判；后处理路径，不改封存脚本"
+}

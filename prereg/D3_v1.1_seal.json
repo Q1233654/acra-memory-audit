@@ -1,0 +1,17 @@
+{
+  "protocol": "ACRA_预注册_D3_v1.1_Amendment1.md",
+  "protocol_sha256": "6f306bb33bc9dd2d6ba4d9484f6f04593b3eea7e996f48dac1deb70bfd478307",
+  "code_sha256": {
+    "p7b_translate.py": "9da12c03f492d79d2e834cfcbf6bb8d9f1ac98751fe8de73c8d0e804c6f163bc"
+  },
+  "data_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sealed_at_utc": "2026-12-12T08:24:23Z",
+  "prior_data_seen": "D3 v1.0 的 P7 结果已知（INADMISSIBLE）；本版只改解码操作化。",
+  "alpha": 0.05,
+  "n": 200,
+  "metric_version": "p7b-preserve-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "new_hypotheses": [
+    "D3-P7b-H1"
+  ]
+}

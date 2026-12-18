@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D7_v1.0.md",
+  "version": "D7_v1.0",
+  "sha256_prereg": "6247f5bd4cc34389d179f7e82d893f3c6aaee4f08e49f70d323922638465990a",
+  "sha256_code": "473a16bfdee6482e41f298f1359ae577b03b3f6a76f93db02c7bf38864ceda1c",
+  "sealed_at": "2026-12-13T03:26:31Z",
+  "note": "批次 B：E5 检索上限 / E6 oracle / E7 格式；仅 1.5B；串行"
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "ACRA_预注册_D2_v1.1_Amendment1.md",
+  "protocol_sha256": "d86af30980f59cd4e1756c7525f11177e125add9dfef3f55d556521349fbeca8",
+  "code_sha256": {
+    "p8b_locomo.py": "8ef0b0462222617272018e6b989e9b4208332171f8090322ff33bb55a994ad82"
+  },
+  "data_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sealed_at_utc": "2026-12-12T08:26:06Z",
+  "prior_data_seen": "P8a 结果已知（p=0.325）；本版加冲突注入与 gated 臂。",
+  "alpha": 0.05,
+  "n": 200,
+  "top_k": 2,
+  "metric_version": "locomo-acc-v1",
+  "model_revision": "local:98d2ff8cc47488d0",
+  "new_hypotheses": [
+    "D2-P8b-H1"
+  ]
+}

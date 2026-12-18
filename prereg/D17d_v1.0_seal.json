@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D17d_v1.0.md",
+  "version": "D17d_v1.0",
+  "sha256_prereg": "8eb01813f2517cb2ac68350b142d09ac70ac01bc9eab3563f25ff70139d68620",
+  "sha256_code": "90d90f5c3a999d972e214d977ed8c15b7033267ce92f83b1ee01a38ebc299ae6",
+  "sealed_at": "2026-12-14T02:18:42Z",
+  "note": "LoCoMo cat==4 单跳，4 选 1；B/M2/M4；1.5B bs=8"
+}

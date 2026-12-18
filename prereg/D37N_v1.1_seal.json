@@ -1,0 +1,10 @@
+{
+  "protocol_id": "D37N_v1.1",
+  "sealed_at_utc": "2026-12-14T13:06:58.570623+00:00",
+  "protocol_path": "prereg/protocols/ACRA_预注册_D37N_v1.1.md",
+  "protocol_sha256": "eabff9221161015ed8507eefe9737f259ad5fca33427043f0575d7ee3a9270d4",
+  "code_path": "code/p38_d37n_v11.py",
+  "code_sha256": "8b01c59515b6bd991f09a6dad5b955b74615b1c685980e50908065b5cac80d44",
+  "data": "LongMemEval oracle knowledge-update",
+  "model": "Qwen2.5-1.5B"
+}

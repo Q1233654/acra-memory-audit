@@ -1,0 +1,12 @@
+{
+  "protocol_id": "D45_no_label_v1.0",
+  "sealed_at_utc": "2026-12-14T14:18:59.320596+00:00",
+  "protocol_path": "prereg/protocols/ACRA_预注册_D45_no_label_v1.0.md",
+  "protocol_sha256": "b82c5aeb80202d86182aae6724da167a903cdcba5b5a3c0d6c51a4c3a9e2a19e",
+  "code_path": "code/p45_nolabel.py",
+  "code_sha256": "307c68fdea04cb4426112171e6946f8ad5527f1fba5bac9d13c5c478673e31f1",
+  "data_path": "data/longmemeval_oracle.json",
+  "data_sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c",
+  "data": "LongMemEval oracle knowledge-update; D37N v1.1 gold-turn set (n=56)",
+  "model": "Qwen2.5-1.5B-Instruct fp16"
+}

@@ -1,0 +1,8 @@
+{
+  "protocol": "ACRA_预注册_D6_v1.0.md",
+  "version": "D6_v1.0",
+  "sha256_prereg": "77d4323fd0c93670294c8d8c5219b61c002bbd77c9c4ecfee2ad4bf87126c7f6",
+  "sha256_code": "12d6d9b6b1d3f56406cadece6de54b8953420629441a78dc169e009fdba05648",
+  "sealed_at": "2026-12-13T03:18:33Z",
+  "note": "批次 A：测量效度 E1–E4；串行执行 E4->E3->E1->E2"
+}
