@@ -2,12 +2,12 @@
 
 **日期**：2026-12-14  
 **协议**：`ACRA_预注册_D37R_D42_v1.0.md`，sha256 `72038bcd7f232b8bb0bc7e1c1b7a05a5f23267dc2b5d98e8ab64b5e6b47e73a4`  
-**代码**：`acra_repro/p32_narrow.py`，sha256 `1ff9e22549f0d6b8c5ea704eaf716c5cb5bcd7e7645f4c80ab483a663a18ce1c`  
+**代码**：`code/p32_narrow.py`，sha256 `1ff9e22549f0d6b8c5ea704eaf716c5cb5bcd7e7645f4c80ab483a663a18ce1c`（与封存值一致）  
 **模型**：Qwen2.5-1.5B-Instruct（fp16，贪心，max_new_tokens=8）  
 **数据**：LoCoMo10；D37R 为同会话自然 donor fallback，不是 LongMemEval  
 **执行**：AI 实验会话（自动化），smoke → seal → full；未改 seal 后参数
 
-**说明**：本报告引用的协议、代码、seal 与 JSON 均位于原始实验目录，未随本仓库发布。
+**说明**：本报告引用的协议、代码、seal 与 JSON 均已随本仓库发布，分别在 `prereg/protocols/`、`code/`、`prereg/`、`out/`。
 
 ---
 

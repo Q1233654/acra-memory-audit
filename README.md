@@ -30,11 +30,12 @@
 acra-memory-audit/
 ├── README.md
 ├── CITATION.cff
-├── LICENSE
+├── LICENSE                    # 文档/结果/图：CC BY 4.0
+├── LICENSE-CODE               # code/ 下代码：MIT
 ├── docs/
 │   ├── 技术报告_v0.4.md      # 完整技术报告
 │   ├── 01_研究说明.md        # 问题、设计、结果、解释
-│   ├── 02_运行记录与复现边界.md  # 运行记录、哈希与复现边界
+│   ├── 02_运行记录与复现边界.md  # 运行记录、哈希对账与复现边界
 │   ├── 03_AI使用与贡献.md    # 谁做了什么
 │   └── 04_边界与不声称.md    # 不要过度解读
 ├── results/
@@ -42,6 +43,16 @@ acra-memory-audit/
 │   ├── 02_D37R_D42_LoCoMo.md
 │   ├── 03_D44_7B.md
 │   └── 04_D45_no_label.md
+├── code/                      # 18 个入口脚本 + acra/ 包，共 37 个 .py
+│   ├── README.md              # 环境、运行方式、模型路径解析、改动声明
+│   └── acra/                  # 记忆模块、预注册账本、判分与任务代码
+├── out/                       # 11 个原始结果 JSON（分析脚本的输入与输出）
+│   └── README.md              # 每个文件是什么、由哪个脚本产出
+├── prereg/                    # 50 个 seal + 43 个 ledger
+│   ├── README.md              # 封存机制、哈希链、脱敏说明、哈希失配
+│   └── protocols/             # 53 份预注册协议正文
+├── data/
+│   └── README.md              # 数据集下载地址与 SHA-256（数据本身不分发）
 └── figures/
     └── fig1_pi_curve.svg
 ```
@@ -73,10 +84,23 @@ acra-memory-audit/
 
 ## 复现
 
-代码、数据、模型不随本仓库分发：代码未发布，数据 15 MB 涉及第三方许可，模型权重为 GB 量级。  
-本仓库不能独立复现实验；运行记录、文件清单、哈希和复现边界见 `docs/02_运行记录与复现边界.md`。
+**分析链可以完全复现，不需要 GPU。** 克隆后从仓库根目录运行：
+
+```bash
+python code/analyze_narrow.py        # → out/e35_narrow_analysis.json
+python code/analyze_narrow_7b.py     # → out/e35_narrow_analysis_7b.json
+python code/analyze_d43_delta.py     # → out/e39_pi_sweep_delta_analysis.json
+python code/compute_em_15b.py        # → 打印 normalized EM
+python code/make_fig1.py             # → figures/fig1_pi_curve.svg
+```
+
+这五个脚本只读 `out/` 里的原始 JSON，输出与仓库中已提交的文件**逐字节一致**。
+
+**GPU 实验需要自备环境**：模型权重（Qwen2.5-1.5B/7B-Instruct、bge-small-en-v1.5）与数据（LongMemEval oracle、LoCoMo10）不随仓库分发，见 `code/README.md` 和 `data/README.md`。7B 需约 8 GB 显存。
+
+完整文件清单、哈希对账、已知的哈希失配与复现边界见 `docs/02_运行记录与复现边界.md`。
 
 ## 许可证
 
-本仓库的文档、结果与图采用 **CC BY 4.0**；全文见 `LICENSE`。  
-代码目前不在本仓库；如果以后加入代码，建议代码用 MIT、文档继续用 CC BY 4.0。
+- 文档、结果、图：**CC BY 4.0**，全文见 `LICENSE`。
+- `code/` 下的代码：**MIT**，全文见 `LICENSE-CODE`。

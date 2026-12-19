@@ -65,6 +65,20 @@ hash = sha256(canonical.encode() + prev.encode())
 
 改动内容见 `code/README.md` 的「已做的路径改写」一节：只改模型路径解析，不涉及计算逻辑、模型权重、解码参数或数据划分。
 
+## 协议正文里的 `acra_repro/` 路径
+
+`protocols/` 下的协议正文是**封存原文，未做任何路径改写**——改写会破坏 `protocol_sha256`，等于篡改预注册。这些正文里出现的 `acra_repro/...` 是原始实验目录名，在本仓库中的对应关系是：
+
+| 协议正文写法 | 本仓库位置 |
+| --- | --- |
+| `acra_repro/xxx.py` | `code/xxx.py` |
+| `acra_repro/out/xxx.json` | `out/xxx.json` |
+| `acra_repro/prereg/xxx.json` | `prereg/xxx.json` |
+| `acra_repro/data/xxx.json` | `data/xxx.json`（需自行下载，见 `data/README.md`） |
+| `acra_repro/acra/xxx.py` | `code/acra/xxx.py` |
+
+另有部分协议引用的脚本（如 `p28_v40.py`、`p6_intent.py`、`p7_translate.py`、`p8b_locomo.py`、`d4_len.py`）属于已停止推进的 ACRA 架构分支，**未随本仓库发布**；它们对应的实验结论也不在本仓库范围内。
+
 ## 已声明的方法边界
 
 - D37R 的 cluster bootstrap 聚类单位是 conversation，共 10 个，分位数不稳。`out/e34`（iters=2000，判定用）与 `out/e35`（iters=5000，报告用）的 CI 数值不同，详见 `out/README.md`。

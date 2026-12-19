@@ -2,13 +2,13 @@
 
 **日期**：2026-12-14
 **执行**：另一个 AI 执行会话（未参与协议/代码编写）；不是独立人工复核
-**协议**：`ACRA_预注册_D45_no_label_v1.0.md`（sealed，未改动）
-**代码**：`acra_repro/p45_nolabel.py`（未改动）
-**结果 JSON**：`acra_repro/out/e45_nolabel.json`
-**控制台日志**：`acra_repro/out/e45_console.log`
-**对照来源**：`acra_repro/out/e38_d37n_v11_1.5b.json`（只读，未重跑）
+**协议**：`prereg/protocols/ACRA_预注册_D45_no_label_v1.0.md`（sealed，未改动）
+**代码**：`code/p45_nolabel.py`（模型路径解析已改写，见 `docs/02_运行记录与复现边界.md`；计算逻辑未动）
+**结果 JSON**：`out/e45_nolabel.json`
+**控制台日志**：`out/e45_console.log`（未发布）
+**对照来源**：`out/e38_d37n_v11_1.5b.json`（只读，未重跑）
 
-**说明**：本报告引用的协议、代码、JSON 和日志均位于原始实验目录，未随本仓库发布。
+**说明**：本报告引用的协议、代码与 JSON 均已随本仓库发布，分别在 `prereg/protocols/`、`code/`、`out/`；控制台日志未发布。
 
 ---
 
@@ -16,11 +16,11 @@
 
 | 项 | 值 |
 |---|---|
-| smoke 命令 | `python p45_nolabel.py --smoke` |
+| smoke 命令 | `python code/p45_nolabel.py --smoke`（工作目录 仓库根） |
 | smoke 退出码 | 0 |
 | smoke 耗时 | 15.1 s |
 | smoke 产物 | `out/e45_nolabel_smoke.json`（n_items=6，n_rows=12，两顺序各 6，invalid=0，empty=0） |
-| full 命令 | `python p45_nolabel.py` |
+| full 命令 | `python code/p45_nolabel.py`（工作目录 仓库根） |
 | full 退出码 | 0 |
 | full 开始 | 2026-12-14T22:20:23+08:00 |
 | full 结束 | 2026-12-14T22:20:46+08:00 |
@@ -54,6 +54,8 @@ full 只运行一次，未因任何结果重跑。
 | data | `821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c` | 未变 |
 
 结论：`HASH_OK`，无 `HASH_MISMATCH`，无 `POST_HASH_MISMATCH`。seal 文件本身未被写入。
+
+> **注（发布时补记）**：上表的 code 哈希是**封存与运行当时**对原始脚本的计算值。为公开发布所做的模型路径改写（见 `docs/02_运行记录与复现边界.md`）使 `code/p45_nolabel.py` 当前哈希变为 `2fa9f6fb…`，与封存值 `307c68fd…` 不同；协议与数据哈希未受影响。封存值未回写。
 
 ---
 
